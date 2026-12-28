@@ -1,0 +1,157 @@
+{
+  "updated_at": "2026-12-28",
+  "sources": [
+    {
+      "id": "digivatlib-indian",
+      "name": "DigiVatLib Indian Funds (Borg.ind, Vat.ind, Borg.lat.767)",
+      "access_status": "open_api",
+      "url": "https://digi.vatlib.it/",
+      "checked_scope": "46/46 Borg.ind.1-30 and Vat.ind.1-28 manifests (13,076 canvases; 360+ folios visually inspected) plus all 253 canvases of Vat.ind.7, 138 of Vat.ind.21-22, and Borg.lat.767 (303 canvases).",
+      "notes": "IIIF Presentation v2 manifests and Image API return HTTP 200. Throttle lightly. All 46 Borg.ind/Vat.ind manifests currently expose Language: [\"und\"] with blank titles and dates. DigiVatLib lists 71 Borg.ind items (28 December 2026), so the 46-manifest census covers only part of the fund."
+    },
+    {
+      "id": "digivatlib-syriac",
+      "name": "DigiVatLib Syriac Funds (Borg.sir, Vat.sir)",
+      "access_status": "open_api",
+      "url": "https://digi.vatlib.it/",
+      "checked_scope": "41 Kerala/Malabar-linked shelfmarks probed; 26 live HTTP 200 manifests cached, 15 returned HTTP 404 (including 8 known Kerala/Mar Joseph codices not yet digitized). 61 visual inspections completed.",
+      "notes": "21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (1468 Nomocanon with 1556 Mar Joseph Bassein note) is live and open for deep inspection."
+    },
+    {
+      "id": "wellcome-api",
+      "name": "Wellcome Collection Catalogue API v2",
+      "access_status": "open_api",
+      "url": "https://api.wellcomecollection.org/catalogue/v2/works",
+      "checked_scope": "596 unique works harvested across Malayalam, Malabar, Hortus Malabaricus, Cochin, Travancore, Cranganore, Van Rheede, Paolino, and Syriac Malabar (90 IIIF presentation items).",
+      "notes": "Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. Check parts links on composite records (e.g., gaq7zj2k -> xbpsc323)."
+    },
+    {
+      "id": "nationaal-archief-voc",
+      "name": "Nationaal Archief VOC 1.04.02 & 4.VEL EAD XML + METS",
+      "access_status": "open_api",
+      "url": "https://service.archief.nl/gaf/api/mets/v1/",
+      "checked_scope": "Full XML parse of 1.04.02.xml (17,299 nodes) and 4.VEL.xml (3,969 nodes). 4.VEL U METS XML and map handles verified HTTP 200.",
+      "notes": "Use historical Dutch spellings (Baipien, Baypin, Crangapoor, Crangenor, Cranganoor) instead of modern Vypeen/Cranganore. Cochin resolutions 1.04.02 inv.nr. 10328 (1788-1789) have been keyword-searched across all 500 scans, with no secure 1341 or Puduvypu reading; they are not fully transcribed by hand."
+    },
+    {
+      "id": "globalise-mcp",
+      "name": "GLOBALISE VOC transcriptions and MCP server",
+      "access_status": "open_api",
+      "url": "https://globalise.nl/content/ai-assistant",
+      "checked_scope": "Targeted searches only: woordenboek titles; inv. 2601, 10404, 10405; Sara Jacoba 1742-1746; Thomas Christians, copper plates and Cheraman Perumal; parts of inv. 2131, 10344, 2248, 2715 and 10377.",
+      "notes": "Search server https://mcp.globalise.nl/mcp needs no login and covers about 4.8 million pages. Transcriptions and English translations are uncorrected machine output: always check the scan. Holiday limits: 28-31 December 2026 open 08:00-20:00 CET, normal service from 4 January 2027. Did not answer from the sandboxed shell used on 2026-12-28; worked from a browser. The English can mistranslate badly (see the debunked 1745 entry)."
+    },
+    {
+      "id": "pgp-github",
+      "name": "Princeton Geniza Project Metadata (GitHub CSVs)",
+      "access_status": "open_api",
+      "url": "https://github.com/princetongenizalab/pgp-metadata",
+      "checked_scope": "All 6 CSV tables (36,849 documents, fragments, footnotes, people, places, sources) scanned for Malabar, Kollam, Pantalayini, Mangalore, and Calicut.",
+      "notes": "Decode CSVs with utf-8-sig to strip BOM. Calicut yields 0 pre-1240 classical Geniza attestations (PGP 6411 is early 16th century)."
+    },
+    {
+      "id": "internet-archive-open",
+      "name": "Internet Archive (Open Texts & Scans)",
+      "access_status": "open_web",
+      "url": "https://archive.org/",
+      "checked_scope": "Reland (1708) hadrianirelandid01reel, Hortus Malabaricus Vols. 1/4/10/11/12, Brill Orient in Utrecht (2021 CC BY-NC 4.0), Della Valle Viaggi (1843), Scher (1909), Paolino 1792/1793/1796/1800, 10 Dutch VOC memoirs, Logan (1887), Bristow (1949).",
+      "notes": "Works reliably via curl -s -G --data-urlencode. Respect borrow-only access locks; do not bypass."
+    },
+    {
+      "id": "fedoapress-petrolini",
+      "name": "FedOAPress (Petrolini 2025, Saperi viventi)",
+      "access_status": "open_web",
+      "url": "https://doi.org/10.6093/978-88-6887-377-6",
+      "checked_scope": "Full 386-page open-access PDF downloaded and searched verbatim for Vat. Ind. 21/22, Lar, Eve, gabr, and Bunyan.",
+      "notes": "DOI resolves to catalog/book/706 (not /book/7, which prompts login). Only 1 mention of Vat. Ind. 21/22 (printed p. 71, fn. 8)."
+    },
+    {
+      "id": "malayalam-wikisource",
+      "name": "Malayalam Wikisource",
+      "access_status": "open_web",
+      "url": "https://ml.wikisource.org/",
+      "checked_scope": "136 historical Kerala records harvested into the pilot gazetteer.",
+      "notes": "Useful for Malayalam historical text cross-referencing and variant place spellings."
+    },
+    {
+      "id": "bsb-munich",
+      "name": "BSB Munich / MDZ (digitale-sammlungen.de)",
+      "access_status": "blocked_waf",
+      "url": "https://www.digitale-sammlungen.de/",
+      "checked_scope": "Search API probe halted immediately upon encountering a bot-check gate.",
+      "notes": "Skip in automated scripts. Do not attempt to bypass anti-bot challenge; inspect manually in a normal browser if needed."
+    },
+    {
+      "id": "bl-eap",
+      "name": "British Library Endangered Archives Programme (eap.bl.uk)",
+      "access_status": "blocked_waf",
+      "url": "https://eap.bl.uk/",
+      "checked_scope": "Catalogued as browser-only; excluded from automated harvesting.",
+      "notes": "WAF-protected against automated clients. Visit manually in a browser when checking Kerala palm-leaf collections."
+    },
+    {
+      "id": "gallica-bnf",
+      "name": "Gallica BnF (gallica.bnf.fr)",
+      "access_status": "blocked_waf",
+      "url": "https://gallica.bnf.fr/",
+      "checked_scope": "Catalogued as browser-only; excluded from automated harvesting.",
+      "notes": "WAF-gated for scripted requests. Use manual browser inspection."
+    },
+    {
+      "id": "oapen-rest",
+      "name": "OAPEN Library REST API (library.oapen.org)",
+      "access_status": "blocked_waf",
+      "url": "https://library.oapen.org/",
+      "checked_scope": "Returned HTTP 403 Forbidden during API probe.",
+      "notes": "Do not retry or bypass. The Orient in Utrecht (2021) was instead checked via its legitimate CC BY-NC 4.0 Internet Archive mirror (oapen-20.500.12657-50786)."
+    },
+    {
+      "id": "leiden-digital",
+      "name": "Leiden Digital Collections (digitalcollections.universiteitleiden.nl)",
+      "access_status": "blocked_waf",
+      "url": "https://digitalcollections.universiteitleiden.nl/",
+      "checked_scope": "Connection reset by peer during scripted probe.",
+      "notes": "Skip automated requests. Reland holds roughly 39 items here; inspect manually in a browser."
+    },
+    {
+      "id": "whg",
+      "name": "World Historical Gazetteer (whgazetteer.org)",
+      "access_status": "blocked_waf",
+      "url": "https://whgazetteer.org/",
+      "checked_scope": "Catalogued as browser-only; excluded from automated harvesting.",
+      "notes": "Do not hammer with scripted fetches."
+    },
+    {
+      "id": "rossi-1948",
+      "name": "Ettore Rossi (1948), Elenco dei manoscritti persiani della BAV",
+      "access_status": "borrow_only_or_offline",
+      "url": "https://archive.org/details/elencodeimanoscr0000etto",
+      "checked_scope": "IA copy is borrow-only; physical check still pending.",
+      "notes": "Covers Vat.pers. rather than Vat.ind., so unlikely to describe Vat.ind.22 c5, but requires physical check before claiming absolute first publication."
+    },
+    {
+      "id": "daiuto-2011",
+      "name": "Francesco d'Aiuto (2011), Guida ai fondi manoscritti della BAV, vol. 1, pp. 616-622",
+      "access_status": "borrow_only_or_offline",
+      "url": "https://www.vaticanlibrary.va/",
+      "checked_scope": "Full text not openly online; cited by Petrolini (2025, p. 71 fn. 8).",
+      "notes": "Physical check still needed to verify whether d'Aiuto mentions Vat.ind.22 c5's Persian wrapper or the Jain/Hindu contents of Vat.ind.21-22."
+    },
+    {
+      "id": "havart-1693",
+      "name": "Daniel Havart (1693), Op- en ondergang van Cormandel, Part 1, fol. 91",
+      "access_status": "borrow_only_or_offline",
+      "url": "https://www.rijksmuseum.nl/",
+      "checked_scope": "Plate confirmed via Rijksmuseum/Jan Luyken metadata ('Der Heijligen Vogelen Berg'); no open full-text scan on IA.",
+      "notes": "Check Utrecht or KB physical copy for exact body spelling ('Tjoroe [?]' vs 'Tjorne [?]')."
+    },
+    {
+      "id": "gpura",
+      "name": "Gpura (Vallavanthara 1984 catalogue scan)",
+      "access_status": "open_web",
+      "url": "https://gpura.org/",
+      "checked_scope": "Vallavanthara, A Catalogue of the Malayalam Manuscripts in the Vatican Library (1984), pp. 76-77 read.",
+      "notes": "The page viewer failed on 28 December 2026, but the IIIF page images at iiif.gpura.org worked."
+    }
+  ]
+}

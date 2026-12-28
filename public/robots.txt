@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://open-archival-ledger.vercel.app/sitemap.xml

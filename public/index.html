@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Open Archival Ledger</title>
+  <meta name="description" content="An appendable public research notebook documenting verified findings, metadata fixes, open leads, negative results, and debunked dead ends across Kerala, Indian Ocean, and Vatican archives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#ledger" class="brand" id="brand-link">Open Archival Ledger</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#ledger" class="nav-link active" data-view="ledger">Ledger</a>
+        <a href="#dead-ends" class="nav-link" data-view="dead-ends">Dead ends</a>
+        <a href="#archives" class="nav-link" data-view="archives">Archive register</a>
+        <a href="#append" class="nav-link" data-view="append">How to append</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <div id="load-error" class="load-error" role="alert" hidden></div>
+
+    <!-- View 1: Main Appendable Ledger -->
+    <section id="view-ledger" class="view active" aria-labelledby="ledger-title">
+      <div class="masthead">
+        <h1 id="ledger-title">Shared archival notes, including dead ends</h1>
+        <p class="masthead-copy">Public-domain (CC0 1.0) notes logged with AI assistance (Antigravity, Claude Code, Codex) and checked against primary scans so future researchers stop repeating work. Never cite this ledger as an authority: open the direct source links and verify yourself.</p>
+      </div>
+
+      <div class="toolbar" aria-label="Filter ledger entries">
+        <div class="toolbar-row toolbar-row-filters">
+          <label for="ledger-search" class="visually-hidden">Search entries</label>
+          <input id="ledger-search" class="text-input" type="search" placeholder="Search shelfmarks, places, names, or caveats" autocomplete="off" />
+
+          <label for="archive-select" class="visually-hidden">Filter by archive</label>
+          <select id="archive-select" class="select-input">
+            <option value="">All archives</option>
+          </select>
+
+          <label for="agent-select" class="visually-hidden">Filter by agent</label>
+          <select id="agent-select" class="select-input">
+            <option value="">All agents</option>
+          </select>
+
+          <label for="region-select" class="visually-hidden">Filter by region</label>
+          <select id="region-select" class="select-input">
+            <option value="">All regions</option>
+          </select>
+        </div>
+
+        <div class="segmented" role="radiogroup" aria-label="Filter by status" id="status-segmented">
+          <label class="seg-item active">
+            <input type="radio" name="statusFilter" value="all" checked />
+            <span>All <span class="seg-count" id="cnt-all">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="statusFilter" value="verified" />
+            <span>Verified <span class="seg-count" id="cnt-verified">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="statusFilter" value="metadata_fix" />
+            <span>Metadata fix <span class="seg-count" id="cnt-metadata_fix">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="statusFilter" value="open_lead" />
+            <span>Open lead <span class="seg-count" id="cnt-open_lead">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="statusFilter" value="negative_result" />
+            <span>Negative result <span class="seg-count" id="cnt-negative_result">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="statusFilter" value="debunked" />
+            <span>Debunked <span class="seg-count" id="cnt-debunked">0</span></span>
+          </label>
+        </div>
+      </div>
+
+      <p class="result-meta" id="ledger-meta">Loading ledger entries</p>
+      <div id="ledger-list" class="ledger-list" role="list"></div>
+    </section>
+
+    <!-- View 2: Negative Results & Debunked Claims -->
+    <section id="view-dead-ends" class="view" aria-labelledby="dead-ends-title" hidden>
+      <div class="masthead">
+        <h1 id="dead-ends-title">Negative checks and debunked leads</h1>
+        <p class="masthead-copy">Everything here returned zero hits inside a bounded corpus or failed primary-source verification, including our own earlier mistakes. Read this before launching a new sweep.</p>
+      </div>
+      <div id="dead-ends-list" class="ledger-list" role="list"></div>
+    </section>
+
+    <!-- View 3: Archive Access Register -->
+    <section id="view-archives" class="view" aria-labelledby="archives-title" hidden>
+      <div class="masthead">
+        <h1 id="archives-title">Archive access register</h1>
+        <p class="masthead-copy">Live status of every API, open scan portal, bot-gated host, and offline printed catalogue checked so far. Do not bypass blocked hosts or repeat failed automated probes.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="segmented" role="radiogroup" aria-label="Filter archive access status" id="source-segmented">
+          <label class="seg-item active">
+            <input type="radio" name="sourceFilter" value="all" checked />
+            <span>All <span class="seg-count" id="scnt-all">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="sourceFilter" value="open_api" />
+            <span>Open API <span class="seg-count" id="scnt-open_api">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="sourceFilter" value="open_web" />
+            <span>Open web <span class="seg-count" id="scnt-open_web">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="sourceFilter" value="blocked_waf" />
+            <span>Blocked or WAF <span class="seg-count" id="scnt-blocked_waf">0</span></span>
+          </label>
+          <label class="seg-item">
+            <input type="radio" name="sourceFilter" value="borrow_only_or_offline" />
+            <span>Offline or borrow-only <span class="seg-count" id="scnt-borrow_only_or_offline">0</span></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Archive or catalogue</th>
+              <th>Access</th>
+              <th>Scope already checked</th>
+              <th>Notes for next run</th>
+            </tr>
+          </thead>
+          <tbody id="archives-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- View 4: Append Workflow for Codex, Claude Code, Antigravity & Humans -->
+    <section id="view-append" class="view" aria-labelledby="append-title" hidden>
+      <div class="masthead">
+        <h1 id="append-title">Append notes from Codex, Claude Code, or by hand</h1>
+        <p class="masthead-copy">Every note lives as one plain Markdown file inside <code>entries/</code>. A zero-dependency Python script validates links and placeholders, rebuilds JSON, and updates <code>/llms.txt</code> for the next agent session.</p>
+      </div>
+
+      <div class="append-flow">
+        <article class="doc-block">
+          <h2>Create, write, and rebuild</h2>
+          <p>Run these three commands inside the repository root to add any finding, metadata fix, open lead, negative check, or debunked dead end.</p>
+          <pre class="code-block"><code>python3 scripts/new_entry.py --slug short-name --status negative_result --title "Clear title" --agent codex
+# edit entries/YYYY-MM-DD-short-name.md with exact shelfmarks and primary links
+python3 scripts/build.py
+python3 -m unittest discover -s tests -v</code></pre>
+          <p>The validator rejects missing fields, duplicate IDs, invalid dates, unresolved <code>TODO</code> or <code>TBD</code> markers, and any <code>verified</code> or <code>metadata_fix</code> note without an HTTP or HTTPS link.</p>
+        </article>
+
+        <article class="doc-block">
+          <h2>Starter prompt for Codex or Claude Code</h2>
+          <p>Paste this into a fresh agent session working in the repository so it reads prior negative checks and blocked hosts before doing any new query.</p>
+          <pre class="code-block" id="agent-prompt-text"><code>Read AGENTS.md, public/llms.txt, and archives/sources.json first.
+Do not repeat negative checks, debunked claims, or requests to blocked_waf hosts.
+After checking primary sources, append a new Markdown note via scripts/new_entry.py, mark uncertain paleography [?], include direct source URLs, then run:
+python3 scripts/build.py && python3 -m unittest discover -s tests -v</code></pre>
+          <button type="button" class="primary-btn" id="copy-prompt-btn">Copy starter prompt</button>
+          <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+        </article>
+
+        <article class="doc-block">
+          <h2>Deploy continuously on Vercel</h2>
+          <p><code>vercel.json</code> configures <code>outputDirectory: "public"</code> and <code>cleanUrls: true</code>. Push your updated <code>entries/</code> folder together with regenerated <code>public/data/ledger.json</code> and <code>public/llms.txt</code> to GitHub, and Vercel redeploys the static site automatically.</p>
+          <p>Machine-readable exports published with every deploy: <a href="/data/ledger.json" target="_blank" rel="noopener noreferrer">/data/ledger.json</a> and <a href="/llms.txt" target="_blank" rel="noopener noreferrer">/llms.txt</a>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Notes and data: CC0 1.0 Public Domain. Code: MIT License.</p>
+      <p class="footer-links">
+        <a href="/data/ledger.json" target="_blank" rel="noopener noreferrer">ledger.json</a>
+        <a href="/llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+        <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">sitemap.xml</a>
+        <span id="footer-updated"></span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Entry Reading Sheet -->
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <aside class="reading-sheet" id="reading-sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet-header">
+      <span class="sheet-status" id="sheet-status"></span>
+      <div class="sheet-actions">
+        <a href="#" class="sheet-fullpage" id="sheet-fullpage">Open full page</a>
+        <button type="button" class="sheet-close" id="sheet-close" aria-label="Close entry">Close</button>
+      </div>
+    </div>
+    <div class="sheet-body">
+      <h2 id="sheet-title"></h2>
+      <p class="sheet-meta-line" id="sheet-meta"></p>
+      <p class="sheet-summary" id="sheet-summary"></p>
+      <div id="sheet-relations"></div>
+      <div class="sheet-caveats" id="sheet-caveats-wrap" hidden>
+        <h3>Caveats and open checks</h3>
+        <p id="sheet-caveats"></p>
+      </div>
+      <div class="sheet-prose" id="sheet-prose"></div>
+      <div class="sheet-section">
+        <h3>Shelfmarks and identifiers</h3>
+        <ul class="plain-list" id="sheet-shelfmarks"></ul>
+      </div>
+      <div class="sheet-section">
+        <h3>Direct primary links</h3>
+        <ul class="plain-list" id="sheet-links"></ul>
+      </div>
+      <p class="sheet-file" id="sheet-file"></p>
+    </div>
+  </aside>
+
+  <script src="/app.js"></script>
+</body>
+</html>

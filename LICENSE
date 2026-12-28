@@ -1,0 +1,45 @@
+Open Archival Ledger Licensing
+==============================
+
+1. Research Notes, Archive Register, and Generated Data (CC0 1.0 Universal)
+---------------------------------------------------------------------------
+All Markdown research entries (`entries/`), archive access metadata
+(`archives/sources.json`), and generated public datasets
+(`public/data/ledger.json`, `public/llms.txt`, `public/entry/*.html`,
+`public/sitemap.xml`) are dedicated to the public domain under the
+Creative Commons CC0 1.0 Universal Public Domain Dedication.
+
+To the extent possible under law, the contributors have waived all copyright
+and related or neighboring rights to these notes and datasets. You may copy,
+modify, distribute, cite, and reuse them freely, including in library
+catalogues, Wikipedia, Wikidata, academic research, and AI pipelines, without
+asking permission.
+
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/
+
+Note: Third-party manuscript scans, printed books, and API records linked from
+this ledger remain subject to the terms and rights statements of their holding
+institutions (e.g. Biblioteca Apostolica Vaticana, Wellcome Collection,
+Nationaal Archief, Princeton Geniza Project, Internet Archive).
+
+
+2. Scripts, Frontend Code, and Tests (MIT License)
+--------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the software files (`scripts/`, `tests/`, `public/index.html`,
+`public/styles.css`, `public/app.js`), to deal in the software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the software,
+and to permit persons to whom the software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
