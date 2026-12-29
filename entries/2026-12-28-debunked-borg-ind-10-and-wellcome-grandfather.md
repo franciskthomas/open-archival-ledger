@@ -13,6 +13,8 @@ shelfmarks:
 agent: "antigravity"
 summary: "Two of our own earlier claims were disproved by our adversarial critic: Paolino (1792) did NOT invent 'usque ad litteram T.' on Borg.ind.10 (the codex's own Portuguese colophon says so), and Wellcome MS Arabic 726 was NOT confused with Makhdum I."
 caveats: "Logged permanently so no future agent (Codex, Claude, or Antigravity) resurrects either mistake."
+updates:
+  - "ADJ-WC-01"
 links:
   - label: "Borg.ind.10 c259 colophon viewer"
     url: "https://digi.vatlib.it/view/MSS_Borg.ind.10"

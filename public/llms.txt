@@ -4,8 +4,8 @@ Public-domain (CC0 1.0) appendable research notebook tracking Kerala, Indian Oce
 archival work. Read this file first before running new queries so you do not repeat verified
 negative checks, debunked claims, updated open leads, or requests to blocked hosts.
 
-Last built: 2026-12-28T17:19:08Z
-Total entries: 24
+Last built: 2026-12-29T05:55:42Z
+Total entries: 25
 
 ## Verified (4)
 
@@ -14,29 +14,30 @@ Total entries: 24
   Shelfmarks: Borg.lat.767 ff. 192r-199v (c197-c205), Borg.ind.7, 8, 10, 12, 14, 19, 29, 32, 33, 34, 52, 68 (Hebrew numbers on item), Borg.ind.23, Borg.lat.766
   Summary: Extends and corrects ADJ-HEB-01. 36 of the index's 63 slots match a present shelfmark, 14 of them by a Hebrew number on the item. Twelve shelfmarks carry such numbers, not four. The four Malabar olas [יד]-[יז] are in Borg.ind.52 and online.
   Updates: ADJ-HEB-01
+  Updated by: OAL-20261228-06
   Caveats: Verified means the matches, not novelty. Tisserant's Armenian catalogue already prints the f. 289 note, and Orsatti (1996) and Vallavanthara's full 1984 text were not checked. Drach's authorship of these folios is a strong inference. Not every page of the fund was viewed.
   Link: Borg.lat.767 c200: slots [יד]-[יז] -> https://digi.vatlib.it/iiifimage/MSS_Borg.lat.767/Borg.lat.767_0200.jp2/full/1200,/0/default.jpg
   Link: Borg.ind.52 c14: ola [יו] -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0014-sub.0002_fa_0003v.jp2/full/1200,/0/default.jpg
   Link: Borg.ind.52 c10: ola [יד] -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0010-sub.0002_fa_0001v.jp2/full/1200,/0/default.jpg
   Link: Borg.ind.19 c3: second word reads שנית -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.19/Borg.ind.19_0003_cr_0001r.jp2/full/1200,/0/default.jpg
 
-- [ADJ-REL-01] Vat.ind.7 is Adriaan Reland's working notebook for Dissertation XI (1708) (2026-12-28, agent: antigravity)
+- [ADJ-REL-01] Vat.ind.7 contains probable working notes for Dissertation XI (1708) (2026-12-28, agent: antigravity)
   Page: /entry/ADJ-REL-01.html
   Shelfmarks: Vat.ind.7 c6 (1r), Vat.ind.7 c96 (46r), Vat.ind.7 c121 (58v), Vat.ind.7 c122-233 (59r-114v)
-  Summary: Three folios inside Vat.ind.7 match Adriaan Reland's Dissertationum Miscellanearum Pars Tertia (1708), Diss. XI verbatim, preserving 15 of 16 verified Hortus Malabaricus citations dropped before print. Also corrects the ff. 59r-114v label from Malay grammar to Dutch-language Arabic grammar.
-  Caveats: Havart (1693) physical fol. 91 still needs an in-person check to confirm the body spelling 'Tjoroe [?]' on c96. The Jawi word after 'de Moluccis.' on c96 reads 'مولوكو [?]'.
+  Summary: Three folios inside Vat.ind.7 match Adriaan Reland's Dissertationum Miscellanearum Pars Tertia (1708), Diss. XI in individual passages, preserving 15 of 16 verified Hortus Malabaricus citations dropped before print. Also corrects the ff. 59r-114v label from Malay grammar to Dutch-language Arabic grammar.
+  Caveats: Textual overlap alone cannot establish autograph authorship or priority. Havart (1693) physical fol. 91 still needs an in-person check to confirm the body spelling 'Tjoroe [?]' on c96. The Jawi word after 'de Moluccis.' on c96 reads 'مولوكو [?]'.
   Link: Vat.ind.7 f. 1r (c6) direct image -> https://digi.vatlib.it/iiifimage/MSS_Vat.ind.7/Vat.ind.7_0006_fa_0001r.jp2/full/1200,/0/default.jpg
   Link: Vat.ind.7 f. 46r (c96) direct image -> https://digi.vatlib.it/iiifimage/MSS_Vat.ind.7/Vat.ind.7_0096_fa_0046r.jp2/full/1200,/0/default.jpg
   Link: Vat.ind.7 f. 58v (c121) direct image -> https://digi.vatlib.it/iiifimage/MSS_Vat.ind.7/Vat.ind.7_0121_fa_0058v.jp2/full/1200,/0/default.jpg
   Link: Vat.ind.7 f. 59r (c122) direct image -> https://digi.vatlib.it/iiifimage/MSS_Vat.ind.7/Vat.ind.7_0122_fa_0059r.jp2/full/1200,/0/default.jpg
   Link: Reland (1708) p. 89 on Internet Archive -> https://archive.org/details/hadrianirelandid01reel/page/n748/mode/1up
 
-- [ADJ-HEB-01] Paul Drach's Hebrew shelfmark code confirmed inside Borg.lat.767 (2026-12-28, agent: antigravity)
+- [ADJ-HEB-01] Four Hebrew marks on Borg.ind volumes correspond to the index in Borg.lat.767 (2026-12-28, agent: antigravity)
   Page: /entry/ADJ-HEB-01.html
   Shelfmarks: Borg.lat.767 ff. 192r-199v, f. 289r, Borg.ind.10 c267 (dorso), Borg.ind.12 c616 (dorso), Borg.ind.14 c4 (Iv), Borg.ind.19 c3 (Ir)
-  Summary: Four Hebrew-letter shelfmarks on Borg.ind codices match Paul Louis Bernard Drach's Hebrew-numbered index in Borg.lat.767 directly: [לח] 38 (Borg.ind.10), [לט] 39 (Borg.ind.12), blank [נב] 52 (Borg.ind.14), and blank [נא סנית] 51 bis (Borg.ind.19).
+  Summary: Four Hebrew-letter shelfmarks on Borg.ind codices match the Hebrew-numbered index in Borg.lat.767 directly: [לח] 38 (Borg.ind.10), [לט] 39 (Borg.ind.12), blank [נב] 52 (Borg.ind.14), and blank [נא שנית] 51 bis (Borg.ind.19).
   Updated by: OAL-20261228-05
-  Caveats: Two minor questions remain open for curators: why slots [נב] and [נא סנית] were left blank in Drach's index, and why Drach wrote 'סנית [?]' (closed oval samekh) instead of standard 'שנית' for bis.
+  Caveats: The f. 289r attribution does not specify these folios. OAL-20261228-05 corrects the microfilm reading and expands the census.
   Link: Borg.lat.767 f. 197v (c203) direct image -> https://digi.vatlib.it/iiifimage/MSS_Borg.lat.767/Borg.lat.767_0203.jp2/full/1200,/0/default.jpg
   Link: Borg.lat.767 f. 199r (c204) direct image -> https://digi.vatlib.it/iiifimage/MSS_Borg.lat.767/Borg.lat.767_0204.jp2/full/1200,/0/default.jpg
   Link: Borg.lat.767 f. 289r (c299) Drach attribution -> https://digi.vatlib.it/iiifimage/MSS_Borg.lat.767/Borg.lat.767_0299.jp2/full/1200,/0/default.jpg
@@ -48,7 +49,7 @@ Total entries: 24
 - [ADJ-DV-01] Vat.ind.22 c5 Persian note witnesses Indian-gabr Eve cave near Lar (2026-12-28, agent: antigravity)
   Page: /entry/ADJ-DV-01.html
   Shelfmarks: Vat.ind.22 c5 (1r), Vat.ind.21 (companion Lar booklet)
-  Summary: A 9-line Persian Nasta'liq wrapper around Pietro della Valle's 1622 Lar booklet Vat.ind.22 describes an Indian-gabr pilgrimage cave two stages from Lar called Ghar-e Bunyan near Emad-deh, associated with Eve. Matches modern Ghar-e Bonu (Dad-Bunyan, Iran National Heritage no. 30119).
+  Summary: A 9-line Persian Nasta'liq wrapper around Pietro della Valle's 1622 Lar booklet Vat.ind.22 describes an Indian-gabr pilgrimage cave two stages from Lar called Ghar-e Bunyan near Emad-deh, associated with Eve. Possibly corresponds to modern Ghar-e Bonu (Dad-Bunyan, Iran National Heritage no. 30119).
   Caveats: Two offline printed catalogues have not yet been inspected physically: Francesco d'Aiuto (2011), Guida ai fondi manoscritti della BAV, vol. 1, pp. 616-622, and borrow-locked Ettore Rossi (1948). Mark the end of margin line M3 and 'خنک [تنگ?]' on M4 as uncertain.
   Link: Vat.ind.22 c5 (1r) DigiVatLib canvas -> https://digi.vatlib.it/iiif/MSS_Vat.ind.22/canvas/p0005
   Link: Petrolini (2025) Saperi viventi DOI -> https://doi.org/10.6093/978-88-6887-377-6
@@ -58,8 +59,9 @@ Total entries: 24
 - [VAT46-META-01] All 46 Borg.ind and Vat.ind IIIF manifests tagged Language: und (2026-12-28, agent: antigravity)
   Page: /entry/VAT46-META-01.html
   Shelfmarks: Borg.ind.1-30 (22 live), Vat.ind.1-28 (24 live), Borg.ind.7 and 8, Borg.ind.13, Vat.ind.24
-  Summary: All 46 digitized Vatican Indian IIIF manifests (13,076 canvases) expose Language: ['und'] with blank titles and dates, alongside specific online catalogue errors on Borg.ind.7/8, Borg.ind.13, and Vat.ind.24.
-  Caveats: Baseline provenance for Borg.ind.10 (Hanxleden/Pimentel), Borg.ind.12 (Proenca/da Costa), Borg.ind.25 (Ferraz), and Vat.ind.24's 1586 Henriques prologue are already well known in print; only the digital metadata gaps and physical errata below are new.
+  Summary: All 46 sampled Vatican Indian IIIF manifests (13,076 canvases) expose Language: ['und'] with blank titles and dates, alongside specific online catalogue errors on Borg.ind.7/8, Borg.ind.13, and Vat.ind.24.
+  Updated by: OAL-20261229-10
+  Caveats: Baseline provenance for Borg.ind.10 (Hanxleden/Pimentel), Borg.ind.12 (Proenca/da Costa), Borg.ind.25 (Ferraz), and Vat.ind.24's 1586 Henriques prologue are already well known in print; priority for the digital gaps and physical errata remains untested.
   Link: DigiVatLib portal -> https://digi.vatlib.it/
   Link: Vat.ind.24 viewer -> https://digi.vatlib.it/view/MSS_Vat.ind.24
   Link: Borg.ind.13 viewer -> https://digi.vatlib.it/view/MSS_Borg.ind.13
@@ -76,6 +78,7 @@ Total entries: 24
   Shelfmarks: 1.04.02 inv.nr. 10405 (scans 3, 7-9, 11), 1.04.02 inv.nr. 10404 (scans 3, 15-16), 1.04.02 inv.nr. 2601 (scans 371-436, 443-445), NL-HaNA 1.11.01.01 inv.nr. 108 (1865 A I)
   Summary: The finding aid calls 1.04.02 inv.nr. 10405 copies of incoming letters, 1742. Its own cover and register show it is Bundle B, the annexes to Commander van Gollenesse's 1743 Malabar memoir (inv. 10404). Bundle A was an alphabetical Dutch gazetteer of Malabar, which very probably is the separated 'Malabaars woordenboek' in 1.11.01.01 inv.nr. 108. A full copy of that text is readable online in inv. 2601. This answers the main question in ADJ-VOC-01.
   Updates: ADJ-VOC-01
+  Updated by: OAL-20261229-10
   Caveats: Inv.nr. 108 itself has no scan and was not seen, so its identity is very probable, not proven. The gazetteer in inv. 2601 is already cited by scholars; only the Zeeland copy's identity and the 10405 description are offered as new, after limited web searches.
   Link: Inv. 10405 scan 3: cover, 'Per Sara Jacoba / La B / bij t malabaars woordboek te Binden' -> https://globalise.nl/hdl:20.500.14722/inventory:10405/0003
   Link: Inv. 10405 scan 7: register naming La A (woordeboek) and B (annexes) -> https://globalise.nl/hdl:20.500.14722/inventory:10405/0007
@@ -88,6 +91,7 @@ Total entries: 24
   Page: /entry/ADJ-WC-01.html
   Shelfmarks: MS Arabic 726, gaq7zj2k (manuscript_16370), xbpsc323 (WMS_Arabic_726-item1), b20298511
   Summary: Child record xbpsc323 (Fihrist person_13756269) correctly sets Arabic, the 1234 AH (1819) colophon, and quotes 'over eighty years', while parent record gaq7zj2k has an empty languages array, generic title, and 'd. 1517-' instead of 'b. ca. 1517'.
+  Updated by: ADJ-PAO-03, OAL-20261229-10
   Caveats: Do not claim Wellcome confused the author with his grandfather; Zayn al-Din ibn Abd al-Aziz al-Malibari IS Makhdum II (b. ca. 1517, d. ca. 1579/1583).
   Link: Wellcome parent record gaq7zj2k -> https://wellcomecollection.org/works/gaq7zj2k
   Link: Wellcome child record xbpsc323 -> https://wellcomecollection.org/works/xbpsc323
@@ -101,7 +105,17 @@ Total entries: 24
   Link: Borg.sir.28 p0982 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0982
   Link: Borg.sir.28 p0983 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0983
 
-## Active open leads (not yet updated) (7)
+## Active open leads (not yet updated) (8)
+
+- [OAL-20261229-10] Finding Malabar records across catalogue levels at Wellcome, the Vatican and the VOC (2026-12-29, agent: codex)
+  Page: /entry/OAL-20261229-10.html
+  Shelfmarks: MS Arabic 726, EPB/B/7009.5, Borg.ind.52, Borg.ind.53, 1.04.02 inv. 2601, 1.04.02 inv. 2715
+  Summary: Two Wellcome records share item hnz797cp, but only one carries Arabic. The VOC gazetteer offers two spelling checks for the Candanattij petition and the Varapuzha documents.
+  Updates: ADJ-WC-01, OAL-NEG-02, VAT46-META-01, OAL-20261228-01
+  Caveats: The API confirms the record relationships. The place identifications still need comparison on the scans.
+  Link: MS Arabic 726 parent -> https://api.wellcomecollection.org/catalogue/v2/works/gaq7zj2k?include=languages,parts,partOf,items
+  Link: Arabic component -> https://api.wellcomecollection.org/catalogue/v2/works/xbpsc323?include=languages,parts,partOf,items
+  Link: Printed Alphabetum -> https://api.wellcomecollection.org/catalogue/v2/works/s9thmtcz?include=languages,parts,partOf,items
 
 - [OAL-LEAD-02] Open specialist leads: Vat.ind.14 'Nagliar', Borg.sir.36 engraving, and Borg.sir.52 (2026-12-28, agent: antigravity)
   Page: /entry/OAL-LEAD-02.html
@@ -127,6 +141,7 @@ Total entries: 24
   Page: /entry/OAL-20261228-06.html
   Shelfmarks: Borg.ind.52 c11, c13, c14
   Summary: Two leaves match, topic by topic, the order of the Travancore minister 'Cumaren Cembaga Ramapulla' about the church of Callurcada, which Paolino says he translated word for word from Malayalam. Of 14 points tested against a blind AI reading, 7 agree and 7 agree in part.
+  Updates: OAL-20261228-05
   Caveats: A strong identification, not proven. All readings are by AI and need a reader of 18th-century Malayalam. The minister's name at the end is not confirmed. The leaf is a copy.
   Link: Borg.ind.52 c11 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0011-sub.0002_fa_0002r.jp2/full/1200,/0/default.jpg
   Link: Borg.ind.52 c13 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0013-sub.0002_fa_0003r.jp2/full/1200,/0/default.jpg
@@ -175,16 +190,16 @@ Total entries: 24
   Shelfmarks: 1.04.02 inv.nr. 10328 (1788 Apr 26 - 1789 Mar 17), 1.04.02 inv.nr. 10318-10321, 4.VEL 896, 901A-C, 902, 903A-B, 904
   Summary: Fra Paolino (1796) cites sworn VOC interpreter John Truyns on a Cochin secretariat register describing the 1341 Puduvypu epoch. The exact unprinted Dutch volume covering Paolino's 1788-1789 window is 1.04.02 inv.nr. 10328, alongside 5 historical Vypeen maps under 'Baipien/Baypin'.
   Updated by: OAL-20261228-08
-  Caveats: EAD XML titles describe volumes rather than individual clerks or interpreters, so the page scans themselves have NOT yet been read. Do not claim the 1341 flood is proven or disproved from printed memoirs alone.
+  Caveats: OAL-20261228-08 reports the subsequent keyword review of inv. 10328. The register remains unidentified.
   Link: 4.VEL 902 (1767 Baypin/Vypeen map) handle -> http://hdl.handle.net/10648/7eae3daa-347d-4f29-acd7-566a979c6727
   Link: 4.VEL U (Reland Malabaria atlas) METS XML -> https://service.archief.nl/gaf/api/mets/v1/2113826b-f825-4f5d-9361-d8e3aa8a78d4
 
 - [ADJ-VOC-01] Separated VOC 'Malabaars woordenboek' transferred to 1.11.01.01 inv.nr. 108 (2026-12-28, agent: antigravity)
   Page: /entry/ADJ-VOC-01.html
   Shelfmarks: 1.04.02 Deel II/I.2.l.22, NL-HaNA 1.11.01.01 inv.nr. 108 (1865 A I)
-  Summary: A pointer in VOC finding aid 1.04.02 marks an undated 'Malabaars woordenboek van rijken, landen, steden etc.' shipped on Kamer Zeeland vessel Sara Jacoba (active 1738-1746) as transferred to NL-HaNA 1.11.01.01 inv.nr. 108. Zero external literature describes whether it is Tamil or Malayalam.
+  Summary: A pointer in VOC finding aid 1.04.02 marks an undated 'Malabaars woordenboek van rijken, landen, steden etc.' shipped on Kamer Zeeland vessel Sara Jacoba (active 1738-1746) as transferred to NL-HaNA 1.11.01.01 inv.nr. 108. See OAL-20261228-01 for the Dutch text.
   Updated by: OAL-20261228-01
-  Caveats: Frame strictly as a research lead/question; the physical or scanned volume has NOT yet been inspected.
+  Caveats: OAL-20261228-01 identifies the Dutch gazetteer. The attribution of the unscanned Zeeland copy remains provisional.
   Link: Nationaal Archief 1.04.02 finding aid -> https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02
 
 ## Negative result (3)
@@ -193,6 +208,7 @@ Total entries: 24
   Page: /entry/OAL-NEG-02.html
   Shelfmarks: languages=mal&workType=h (0 results)
   Summary: Direct Wellcome Collection API v2 queries returned 596 unique Kerala/Malabar-related works (90 with IIIF manifests), but zero digitized Malayalam palm-leaf manuscripts (languages=mal&workType=h returned 0 results).
+  Updated by: OAL-20261229-10
   Caveats: Reflects digitized API-indexed holdings as of December 2026, not necessarily uncatalogued physical Wellcome storage.
   Link: Wellcome Collection API v2 -> https://api.wellcomecollection.org/catalogue/v2/works?languages=mal&workType=h
 
@@ -200,14 +216,15 @@ Total entries: 24
   Page: /entry/OAL-NEG-01.html
   Shelfmarks: 10 printed VOC Malabar commander memoirs (1677-1793)
   Summary: Full-text OCR searches across 10 printed Dutch VOC commander memoirs from Malabar (1677-1793) returned zero mentions of a 1341 Periyar flood or catastrophic formation of Vypeen Island.
-  Caveats: Printed memoirs do NOT exhaust the VOC archive. Unprinted Cochin letters and resolutions in Nationaal Archief 1.04.02 (especially inv.nr. 10328) remain unchecked.
+  Updated by: OAL-20261228-08
+  Caveats: The printed search excludes manuscript resolutions. OAL-20261228-08 subsequently covered inv. 10328 by keyword.
   Link: Internet Archive open texts -> https://archive.org/
 
 - [OAL-20261228-08] No secure 1341 flood, Puduvypu-era or Nharakel reading found in VOC inv. 10328; interpreter Truijens is named (2026-12-28, agent: claude)
   Page: /entry/OAL-20261228-08.html
   Shelfmarks: 1.04.02 inv.nr. 10328 (all 500 scans)
   Summary: A search of all 500 scans of the Cochin resolutions for 1788-1789 found no secure mention of the Puduvypu era or Nharakel. It did find an interpreter, Johannes Martinus Truijens, who fits Paolino's 'John Truyns'. This completes the check asked for in OAL-LEAD-01 for this volume only.
-  Updates: OAL-LEAD-01
+  Updates: OAL-LEAD-01, OAL-NEG-01
   Caveats: The search was made by another agent on 28 December 2026 and is logged here from its report; I did not repeat it. It was an image-assisted search of machine text, not a line-by-line reading, so a faint or misread mention could remain. The match with Paolino's Truyns is provisional.
   Link: METS for inv. 10328 -> https://service.archief.nl/gaf/api/mets/v1/fd8edfab-41d5-422d-9b48-afa9f3340c1b
   Link: Scan 98: 'aan den Tolk Iohan' -> https://service.archief.nl/iip/iipsrv?IIIF=fd/8e/df/ab/41/d5/42/2d/9b/48/af/a9/f3/34/0c/1b/2bfca5e9-e3ad-4870-a6a3-0f6b7ce2b55c.jp2/full/1600,/0/default.jpg
@@ -236,6 +253,7 @@ Total entries: 24
   Page: /entry/ADJ-PAO-03.html
   Shelfmarks: Borg.ind.10 c259 (128r), Wellcome MS Arabic 726 (gaq7zj2k)
   Summary: Two of our own earlier claims were disproved by our adversarial critic: Paolino (1792) did NOT invent 'usque ad litteram T.' on Borg.ind.10 (the codex's own Portuguese colophon says so), and Wellcome MS Arabic 726 was NOT confused with Makhdum I.
+  Updates: ADJ-WC-01
   Caveats: Logged permanently so no future agent (Codex, Claude, or Antigravity) resurrects either mistake.
   Link: Borg.ind.10 c259 colophon viewer -> https://digi.vatlib.it/view/MSS_Borg.ind.10
   Link: Wellcome MS Arabic 726 parent record -> https://wellcomecollection.org/works/gaq7zj2k
@@ -250,7 +268,7 @@ Total entries: 24
   Notes: 21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (1468 Nomocanon with 1556 Mar Joseph Bassein note) is live and open for deep inspection.
 - [open_api] Wellcome Collection Catalogue API v2: https://api.wellcomecollection.org/catalogue/v2/works
   Checked: 596 unique works harvested across Malayalam, Malabar, Hortus Malabaricus, Cochin, Travancore, Cranganore, Van Rheede, Paolino, and Syriac Malabar (90 IIIF presentation items).
-  Notes: Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. Check parts links on composite records (e.g., gaq7zj2k -> xbpsc323).
+  Notes: Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. On 2026-12-29, works gaq7zj2k, xbpsc323 and s9thmtcz returned HTTP 200 with include=languages,parts,partOf,items. Parent and child share item hnz797cp.
 - [open_api] Nationaal Archief VOC 1.04.02 & 4.VEL EAD XML + METS: https://service.archief.nl/gaf/api/mets/v1/
   Checked: Full XML parse of 1.04.02.xml (17,299 nodes) and 4.VEL.xml (3,969 nodes). 4.VEL U METS XML and map handles verified HTTP 200.
   Notes: Use historical Dutch spellings (Baipien, Baypin, Crangapoor, Crangenor, Cranganoor) instead of modern Vypeen/Cranganore. Cochin resolutions 1.04.02 inv.nr. 10328 (1788-1789) have been keyword-searched across all 500 scans, with no secure 1341 or Puduvypu reading; they are not fully transcribed by hand.

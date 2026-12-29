@@ -13,8 +13,8 @@ shelfmarks:
   - "Borg.ind.13"
   - "Vat.ind.24"
 agent: "antigravity"
-summary: "All 46 digitized Vatican Indian IIIF manifests (13,076 canvases) expose Language: ['und'] with blank titles and dates, alongside specific online catalogue errors on Borg.ind.7/8, Borg.ind.13, and Vat.ind.24."
-caveats: "Baseline provenance for Borg.ind.10 (Hanxleden/Pimentel), Borg.ind.12 (Proenca/da Costa), Borg.ind.25 (Ferraz), and Vat.ind.24's 1586 Henriques prologue are already well known in print; only the digital metadata gaps and physical errata below are new."
+summary: "All 46 sampled Vatican Indian IIIF manifests (13,076 canvases) expose Language: ['und'] with blank titles and dates, alongside specific online catalogue errors on Borg.ind.7/8, Borg.ind.13, and Vat.ind.24."
+caveats: "Baseline provenance for Borg.ind.10 (Hanxleden/Pimentel), Borg.ind.12 (Proenca/da Costa), Borg.ind.25 (Ferraz), and Vat.ind.24's 1586 Henriques prologue are already well known in print; priority for the digital gaps and physical errata remains untested."
 links:
   - label: "DigiVatLib portal"
     url: "https://digi.vatlib.it/"
@@ -26,7 +26,7 @@ links:
 
 ## Evidence checked
 
-Programmatic structural scan of all 46 live `Borg.ind` and `Vat.ind` IIIF manifests (13,076 canvases) paired with 360 visually inspected folios and an independent critic audit (0 URI mismatches).
+Programmatic structural scan of 46 sampled live `Borg.ind` and `Vat.ind` IIIF manifests (13,076 canvases) paired with 360 visually inspected folios and an independent critic audit (0 URI mismatches).
 
 ## Specific catalogue errors verified
 

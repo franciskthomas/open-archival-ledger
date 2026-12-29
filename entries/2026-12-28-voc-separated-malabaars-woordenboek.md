@@ -10,8 +10,8 @@ shelfmarks:
   - "1.04.02 Deel II/I.2.l.22"
   - "NL-HaNA 1.11.01.01 inv.nr. 108 (1865 A I)"
 agent: "antigravity"
-summary: "A pointer in VOC finding aid 1.04.02 marks an undated 'Malabaars woordenboek van rijken, landen, steden etc.' shipped on Kamer Zeeland vessel Sara Jacoba (active 1738-1746) as transferred to NL-HaNA 1.11.01.01 inv.nr. 108. Zero external literature describes whether it is Tamil or Malayalam."
-caveats: "Frame strictly as a research lead/question; the physical or scanned volume has NOT yet been inspected."
+summary: "A pointer in VOC finding aid 1.04.02 marks an undated 'Malabaars woordenboek van rijken, landen, steden etc.' shipped on Kamer Zeeland vessel Sara Jacoba (active 1738-1746) as transferred to NL-HaNA 1.11.01.01 inv.nr. 108. See OAL-20261228-01 for the Dutch text."
+caveats: "OAL-20261228-01 identifies the Dutch gazetteer. The attribution of the unscanned Zeeland copy remains provisional."
 links:
   - label: "Nationaal Archief 1.04.02 finding aid"
     url: "https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02"
@@ -23,4 +23,4 @@ Verbatim XML parse of Nationaal Archief VOC 1.04.02 EAD XML (`Deel II/I.2.l.22`,
 
 ## Next step
 
-Check whether `NL-HaNA 1.11.01.01 inv.nr. 108` has an open EAD/METS scan on Nationaal Archief and verify whether *"Malabaars"* here denotes Tamil or Malayalam.
+Compare the opening entries of 1.11.01.01 inv. 108 with 1.04.02 inv. 2601 scan 371 when the former becomes available.

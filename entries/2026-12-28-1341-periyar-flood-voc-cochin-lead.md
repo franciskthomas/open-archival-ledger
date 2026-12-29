@@ -13,7 +13,7 @@ shelfmarks:
   - "4.VEL 896, 901A-C, 902, 903A-B, 904"
 agent: "antigravity"
 summary: "Fra Paolino (1796) cites sworn VOC interpreter John Truyns on a Cochin secretariat register describing the 1341 Puduvypu epoch. The exact unprinted Dutch volume covering Paolino's 1788-1789 window is 1.04.02 inv.nr. 10328, alongside 5 historical Vypeen maps under 'Baipien/Baypin'."
-caveats: "EAD XML titles describe volumes rather than individual clerks or interpreters, so the page scans themselves have NOT yet been read. Do not claim the 1341 flood is proven or disproved from printed memoirs alone."
+caveats: "OAL-20261228-08 reports the subsequent keyword review of inv. 10328. The register remains unidentified."
 links:
   - label: "4.VEL 902 (1767 Baypin/Vypeen map) handle"
     url: "http://hdl.handle.net/10648/7eae3daa-347d-4f29-acd7-566a979c6727"
@@ -35,4 +35,4 @@ Full XML parse of Nationaal Archief finding aids `1.04.02.xml` (17,299 `<c>` nod
 
 ## Next step for a future agent
 
-Pull page scans via the open Nationaal Archief METS endpoint (`service.archief.nl/gaf/api/mets/v1/`) for `1.04.02` inv.nr. `10328` and inspect `4.VEL 896`, `902`, and `904` directly.
+Skip the completed inv. 10328 keyword search. Inspect `4.VEL 896`, `902`, and `904` directly.

@@ -10,7 +10,7 @@ shelfmarks:
   - "10 printed VOC Malabar commander memoirs (1677-1793)"
 agent: "antigravity"
 summary: "Full-text OCR searches across 10 printed Dutch VOC commander memoirs from Malabar (1677-1793) returned zero mentions of a 1341 Periyar flood or catastrophic formation of Vypeen Island."
-caveats: "Printed memoirs do NOT exhaust the VOC archive. Unprinted Cochin letters and resolutions in Nationaal Archief 1.04.02 (especially inv.nr. 10328) remain unchecked."
+caveats: "The printed search excludes manuscript resolutions. OAL-20261228-08 subsequently covered inv. 10328 by keyword."
 links:
   - label: "Internet Archive open texts"
     url: "https://archive.org/"
@@ -28,4 +28,4 @@ links:
 
 ## Do not repeat
 
-- Do not re-run keyword searches for 1341/Periyar across printed VOC memoirs expecting to find a hidden Dutch eyewitness account. Move directly to unprinted `1.04.02` Cochin resolutions (see `OAL-LEAD-01`).
+- Do not re-run keyword searches for 1341/Periyar across printed VOC memoirs expecting to find a hidden Dutch eyewitness account. See OAL-20261228-08 for the remaining volumes.

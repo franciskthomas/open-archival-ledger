@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "sources": [
     {
       "id": "digivatlib-indian",
@@ -23,7 +23,7 @@
       "access_status": "open_api",
       "url": "https://api.wellcomecollection.org/catalogue/v2/works",
       "checked_scope": "596 unique works harvested across Malayalam, Malabar, Hortus Malabaricus, Cochin, Travancore, Cranganore, Van Rheede, Paolino, and Syriac Malabar (90 IIIF presentation items).",
-      "notes": "Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. Check parts links on composite records (e.g., gaq7zj2k -> xbpsc323)."
+      "notes": "Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. On 2026-12-29, works gaq7zj2k, xbpsc323 and s9thmtcz returned HTTP 200 with include=languages,parts,partOf,items. Parent and child share item hnz797cp."
     },
     {
       "id": "nationaal-archief-voc",

@@ -12,7 +12,7 @@ shelfmarks:
   - "Vat.ind.22 c5 (1r)"
   - "Vat.ind.21 (companion Lar booklet)"
 agent: "antigravity"
-summary: "A 9-line Persian Nasta'liq wrapper around Pietro della Valle's 1622 Lar booklet Vat.ind.22 describes an Indian-gabr pilgrimage cave two stages from Lar called Ghar-e Bunyan near Emad-deh, associated with Eve. Matches modern Ghar-e Bonu (Dad-Bunyan, Iran National Heritage no. 30119)."
+summary: "A 9-line Persian Nasta'liq wrapper around Pietro della Valle's 1622 Lar booklet Vat.ind.22 describes an Indian-gabr pilgrimage cave two stages from Lar called Ghar-e Bunyan near Emad-deh, associated with Eve. Possibly corresponds to modern Ghar-e Bonu (Dad-Bunyan, Iran National Heritage no. 30119)."
 caveats: "Two offline printed catalogues have not yet been inspected physically: Francesco d'Aiuto (2011), Guida ai fondi manoscritti della BAV, vol. 1, pp. 616-622, and borrow-locked Ettore Rossi (1948). Mark the end of margin line M3 and 'خنک [تنگ?]' on M4 as uncertain."
 links:
   - label: "Vat.ind.22 c5 (1r) DigiVatLib canvas"
@@ -29,7 +29,7 @@ All 48 canvases of `Vat.ind.22` and 90 canvases of `Vat.ind.21` were visually in
 
 - **Main block (lines 1-5):** Describes a pilgrimage site of Indian *gabr*s (`گبریان هندی`) two halting-stages near Lār (`دو منزل نزدیک لار`), a cave where Eve (`حوا زن آدم صفی`), wife of Adam, is said to lie, called **Bunyān** (`و ان غار يسمى بنيان`).
 - **Right-margin continuation (M1-M4):** Places the cave one *farsakh* from **`عماد ده`** (*ʿImād-dih*, modern Emādshahr, Lārestān), noting water constantly drips from the mountain flank and that it is a cool (`خنک [تنگ?]`) place.
-- **Real-world match:** Modern **Ghār-e Bonū** (`غار بنوو`), historically **Dād-Bunyān** (`دادبنیان`, Iran National Heritage no. 30119), 12 km south of Emādshahr in Mt. Gaubast, famous for perennial ceiling drips filling 24 rock-cut stone basins.
+- **Proposed match [?]:** Modern **Ghār-e Bonū** (`غار بنوو`), historically **Dād-Bunyān** (`دادبنیان`, Iran National Heritage no. 30119), 12 km south of Emādshahr in Mt. Gaubast, famous for perennial ceiling drips filling 24 rock-cut stone basins.
 
 ## Prior-literature check
 
@@ -40,4 +40,4 @@ All 48 canvases of `Vat.ind.22` and 90 canvases of `Vat.ind.21` were visually in
 ## Do not repeat
 
 - Do not re-search Petrolini (2025) or the 1843 *Viaggi* for this cave; both are completely checked.
-- Only remaining check before asserting absolute first publication: inspect physical d'Aiuto (2011) pp. 616-622 and Rossi (1948).
+- Priority remains unestablished even after these checks. For further comparison: inspect physical d'Aiuto (2011) pp. 616-622 and Rossi (1948).
