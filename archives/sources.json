@@ -160,6 +160,22 @@
       "url": "https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf",
       "checked_scope": "PDF page 9, nos. 18 and 19. Compared 2012.002.0039 with Borg.sir.36 p0002.",
       "notes": "HTTP 200. The composition of no. 18 is reversed relative to the Vatican print."
+    },
+    {
+      "id": "gedsh-thomas-christians",
+      "name": "Gorgias Encyclopedic Dictionary of the Syriac Heritage",
+      "access_status": "open_web",
+      "url": "https://gedsh.bethmardutho.org/entry/Thomas-Christians",
+      "checked_scope": "Sebastian P. Brock, Thomas Christians, paragraph on Mar Atallah and the 1653 oath at Mattancherry.",
+      "notes": "HTTP 200. A published comparison for VOC 2715. The Dutch account names Mar Iohannes."
+    },
+    {
+      "id": "kerala-calling-kollam-era",
+      "name": "Kerala Calling (Government of Kerala)",
+      "access_status": "open_web",
+      "url": "https://keralacalling.kerala.gov.in/manipravalam-literatures-depiction-of-keralas-material-life/",
+      "checked_scope": "Manipravalam Literature’s Depiction of Kerala’s Material Life, paragraph on the Kollam era beginning in 825 CE.",
+      "notes": "The HTML article returned HTTP 200. The September 2023 issue PDF on prd.kerala.gov.in returned HTTP 404."
     }
   ]
 }

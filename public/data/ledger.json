@@ -1,14 +1,14 @@
 {
   "name": "Open Archival Ledger",
   "license": "CC0-1.0 (notes and data), MIT (code)",
-  "built_at": "2026-12-29T06:51:17Z",
+  "built_at": "2026-12-29T08:33:09Z",
   "counts": {
-    "verified": 5,
+    "verified": 6,
     "metadata_fix": 5,
     "open_lead": 11,
     "negative_result": 3,
     "debunked": 3,
-    "total": 27
+    "total": 28
   },
   "archive_facets": [
     "Biblioteca Apostolica Vaticana",
@@ -52,6 +52,93 @@
     "Vatican Borgia Collection (Malabar and Tamil)"
   ],
   "entries": [
+    {
+      "id": "OAL-20261229-14",
+      "url": "/entry/OAL-20261229-14.html",
+      "slug": "2026-12-29-voc-candanattij-mattancherry-oath",
+      "file": "entries/2026-12-29-voc-candanattij-mattancherry-oath.md",
+      "title": "Candanattij in the Malabar gazetteer and the petition recounting the Mattancherry oath",
+      "date": "2026-12-29",
+      "status": "verified",
+      "status_label": "Verified",
+      "region": "Kerala",
+      "archives": [
+        "Nationaal Archief (VOC)"
+      ],
+      "shelfmarks": [
+        "1.04.02 inv.nr. 2601 (scans 391, 436)",
+        "1.04.02 inv.nr. 2715 (scans 442–445, context 441, 446–447)"
+      ],
+      "agent": "codex",
+      "updates": [
+        "OAL-20261228-04",
+        "OAL-20261229-10"
+      ],
+      "supersedes": [],
+      "summary": "The petitioners’ address ‘tot Candanattij en Paroe’ matches the gazetteer’s Candanattij. The Dutch copy pairs Quilon year 828 with 1643 and places the oath in the church of Mattancherry.",
+      "caveats": "The scan readings verify what the Dutch copy reports. The identity of Mar Iohannes, the link to the Coonan Cross oath and the modern identification of Warapolij remain provisional.",
+      "links": [
+        {
+          "label": "2601, scan 391 · Candanattij, fol. 170r",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=ca/9e/2b/b9/da/f0/4c/13/83/c6/18/6c/68/6a/5e/ba/eada9a95-92f8-4fd4-b645-c74a890d8f22.jp2/full/3600,/0/default.jpg"
+        },
+        {
+          "label": "2601, scan 436 · Warapolij, first entry",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=ca/9e/2b/b9/da/f0/4c/13/83/c6/18/6c/68/6a/5e/ba/f63beb9f-979c-47c7-8ead-78366da302bd.jp2/full/3600,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 441 · introduction to the two complaints",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/e6a7c269-4e21-4ea2-bb37-610c7e0969c0.jp2/full/1800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 442 · address to Siersma",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/4b5ba072-b138-4968-84c3-6c7dc23278b5.jp2/full/2800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 443 · dates, landing and oath",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/5f21504f-95e4-46e8-a7b1-2c00fa092634.jp2/full/2800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 444 · terms of the oath",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/3a05c726-0c84-44bf-8f4d-d050f26ab40d.jp2/full/2800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 445 · church of Candanattij",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/99c55a10-37dc-40e0-84b9-d155a96001cc.jp2/full/1800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 446 · second complaint",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/7da3264a-05fd-475c-bfed-f8ca13bcba37.jp2/full/1800,/0/default.jpg"
+        },
+        {
+          "label": "2715, scan 447 · folio 483",
+          "url": "https://service.archief.nl/iip/iipsrv?IIIF=14/43/78/db/a9/f8/4f/46/a6/5d/d3/c9/fd/6e/49/c0/01f74860-081f-4183-ae2d-3cebae3ff607.jp2/full/1800,/0/default.jpg"
+        }
+      ],
+      "body_markdown": "## Two places three mijlen from Cochin\n\nVan Gollenesse’s Malabar gazetteer places both Candanattij and Warapolij three mijlen from Cochin. It distinguishes them by the bazaar and St Thomas Christians at Candanattij and the Carmelite bishop at Warapolij. The Syrian priests and Christians who petitioned Commander Siersma use the first spelling exactly.\n\nI read the Nationaal Archief images directly, matching the numbered TIFF labels to their IIIF images in the METS records for [2601](https://service.archief.nl/gaf/api/mets/v1/ca9e2bb9-daf0-4c13-83c6-186c686a5eba) and [2715](https://service.archief.nl/gaf/api/mets/v1/144378db-a9f8-4f46-a65d-d3c9fd6e49c0). In the extracts, / marks a line break and // a change of scan. I regularize spacing and long s, render the dotted ending as ij and mark doubtful letters or words with [?].\n\n**2601, scan 391, fol. 170r.** Candanattij is the first large headword below the continuation of the previous entry.\n\n> Candanattij, een groot Bassaar 3. mijlen van Cochin, alwaar veele / St Thomas Christenen woonen en groote peper handelaars\n\nThe writer describes a large bazaar where many St Thomas Christians and prominent pepper merchants live. The next line places the residence of their bishop, Mar Thome, there.\n\n**2601, scan 436, first entry.** The writer first assigns the village to Mangattij, then describes divided authority.\n\n> Warapolij een dorp 3 mijlen van Cochin gelegen toebehorende / Mangattij\n\n> het staat thans onder Mangattij, paroe [?], en / angecaijmaal [?]\n\nBetween these clauses the writer mentions the Carmelite bishop and European missionaries. This supports the proposed identification with Varapuzha, which remains provisional. The second name in the list of three is harder to read than Paroe in the petition. I retain the Dutch unit of distance.\n\n## The petition to Siersma\n\n**2715, scans 441–442.** Scan 441 introduces two complaints after an item dated 21 February 1748 at Cochin. The first complaint opens with `Verhaal` on 442. The last two lines of the heading give the petitioners’ place of residence.\n\n> woonagtig / tot Candanattij en Paroe\n\nThe double t and final ij in **Candanattij** agree with scan 391. Scan 445 repeats `van Candanattij` in the passage about the church and its cross. The February date gives context for the 1748 attribution. No signing date for the petition appears on 442–445.\n\n**2715, scan 443, middle of the page.** The year belongs to the account of the bishop’s landing.\n\n> gebeurde het in 't Jaar Coilan [?] / 828 ofte aº: 1643: dat eenen / Sijriaansen [?] bisschop genᵗ: Mar / Iohannes op Maliapoer quam / aantelanden\n\nI render the initial of Iohannes as I, a form also used for J. The petition says that Mar Iohannes landed at Maliapoer and that the Portuguese seized him and sent him away by ship.\n\nBoth numbers in the Dutch copy are clear. It equates **828 with 1643**. If Kollam (Quilon) year 1 began in [825 CE](https://keralacalling.kerala.gov.in/manipravalam-literatures-depiction-of-keralas-material-life/), year 828 began 827 years later, in 1652, and ran into 1653. The passage gives no month. The copy does not establish who made the conversion.\n\n**2715, foot of scan 443 and top of 444.** The catchword at the foot is repeated on the next page and transcribed once.\n\n> vergaderden Zij Sig gesamentlijk [?] / in de kerk van Mattancherij, / alwaar Zij een eed hebben // geswooren, dat Zij naar desen met / de roomsgezinde over goed en / quaat niet meer sullen spreeken, / nog verhandelen\n\nThe petitioners say the Christians assembled in the church of Mattancherry and swore that they would no longer speak or negotiate with Roman Catholics on any matter, good or bad. This is reported speech. The passage gives no separate date for the oath and mentions no cross. The cross on 445 belongs to the dispute over the church at Candanattij.\n\n## Prior account and limits\n\nSebastian P. Brock’s [Thomas Christians](https://gedsh.bethmardutho.org/entry/Thomas-Christians) in the *Gorgias Encyclopedic Dictionary of the Syriac Heritage* places the Coonan Cross oath at Mattancherry in 1653 and names Mar Atallah in connection with a report of drowning. The place, oath and sequence after the bishop’s removal make a connection plausible. The Dutch text calls the bishop Mar Iohannes. This comparison cannot establish that the names refer to the same man. The limited literature check establishes no publication priority.\n\n## Do not repeat\n\n- Use 2601/391 and 436 for the headwords and 2715/442–445 for the address, landing and oath. Preserve 1643 when quoting the copy.\n- Do not join the end of 445 directly to the text on 446. The catchword on 445 is `mapile` [?], 446 opens with `Cochin` and introduces another complaint, and the folio numbers jump from 481 on 445 to 483 on 447. Locate folio 482 or a parallel copy before reconstructing the close.\n- The 1732 inquiry in 1.04.02 inv.nr. 2248, scans 1392–1417, remains a separate open question from OAL-20261228-04.",
+      "body_html": "<h2>Two places three mijlen from Cochin</h2>\n<p>Van Gollenesse’s Malabar gazetteer places both Candanattij and Warapolij three mijlen from Cochin. It distinguishes them by the bazaar and St Thomas Christians at Candanattij and the Carmelite bishop at Warapolij. The Syrian priests and Christians who petitioned Commander Siersma use the first spelling exactly.</p>\n<p>I read the Nationaal Archief images directly, matching the numbered TIFF labels to their IIIF images in the METS records for <a href=\"https://service.archief.nl/gaf/api/mets/v1/ca9e2bb9-daf0-4c13-83c6-186c686a5eba\" target=\"_blank\" rel=\"noopener noreferrer\">2601</a> and <a href=\"https://service.archief.nl/gaf/api/mets/v1/144378db-a9f8-4f46-a65d-d3c9fd6e49c0\" target=\"_blank\" rel=\"noopener noreferrer\">2715</a>. In the extracts, / marks a line break and // a change of scan. I regularize spacing and long s, render the dotted ending as ij and mark doubtful letters or words with [?].</p>\n<p><strong>2601, scan 391, fol. 170r.</strong> Candanattij is the first large headword below the continuation of the previous entry.</p>\n<blockquote><p>Candanattij, een groot Bassaar 3. mijlen van Cochin, alwaar veele / St Thomas Christenen woonen en groote peper handelaars</p></blockquote>\n<p>The writer describes a large bazaar where many St Thomas Christians and prominent pepper merchants live. The next line places the residence of their bishop, Mar Thome, there.</p>\n<p><strong>2601, scan 436, first entry.</strong> The writer first assigns the village to Mangattij, then describes divided authority.</p>\n<blockquote><p>Warapolij een dorp 3 mijlen van Cochin gelegen toebehorende / Mangattij</p></blockquote>\n<blockquote><p>het staat thans onder Mangattij, paroe [?], en / angecaijmaal [?]</p></blockquote>\n<p>Between these clauses the writer mentions the Carmelite bishop and European missionaries. This supports the proposed identification with Varapuzha, which remains provisional. The second name in the list of three is harder to read than Paroe in the petition. I retain the Dutch unit of distance.</p>\n<h2>The petition to Siersma</h2>\n<p><strong>2715, scans 441–442.</strong> Scan 441 introduces two complaints after an item dated 21 February 1748 at Cochin. The first complaint opens with <code>Verhaal</code> on 442. The last two lines of the heading give the petitioners’ place of residence.</p>\n<blockquote><p>woonagtig / tot Candanattij en Paroe</p></blockquote>\n<p>The double t and final ij in <strong>Candanattij</strong> agree with scan 391. Scan 445 repeats <code>van Candanattij</code> in the passage about the church and its cross. The February date gives context for the 1748 attribution. No signing date for the petition appears on 442–445.</p>\n<p><strong>2715, scan 443, middle of the page.</strong> The year belongs to the account of the bishop’s landing.</p>\n<blockquote><p>gebeurde het in &#x27;t Jaar Coilan [?] / 828 ofte aº: 1643: dat eenen / Sijriaansen [?] bisschop genᵗ: Mar / Iohannes op Maliapoer quam / aantelanden</p></blockquote>\n<p>I render the initial of Iohannes as I, a form also used for J. The petition says that Mar Iohannes landed at Maliapoer and that the Portuguese seized him and sent him away by ship.</p>\n<p>Both numbers in the Dutch copy are clear. It equates <strong>828 with 1643</strong>. If Kollam (Quilon) year 1 began in <a href=\"https://keralacalling.kerala.gov.in/manipravalam-literatures-depiction-of-keralas-material-life/\" target=\"_blank\" rel=\"noopener noreferrer\">825 CE</a>, year 828 began 827 years later, in 1652, and ran into 1653. The passage gives no month. The copy does not establish who made the conversion.</p>\n<p><strong>2715, foot of scan 443 and top of 444.</strong> The catchword at the foot is repeated on the next page and transcribed once.</p>\n<blockquote><p>vergaderden Zij Sig gesamentlijk [?] / in de kerk van Mattancherij, / alwaar Zij een eed hebben // geswooren, dat Zij naar desen met / de roomsgezinde over goed en / quaat niet meer sullen spreeken, / nog verhandelen</p></blockquote>\n<p>The petitioners say the Christians assembled in the church of Mattancherry and swore that they would no longer speak or negotiate with Roman Catholics on any matter, good or bad. This is reported speech. The passage gives no separate date for the oath and mentions no cross. The cross on 445 belongs to the dispute over the church at Candanattij.</p>\n<h2>Prior account and limits</h2>\n<p>Sebastian P. Brock’s <a href=\"https://gedsh.bethmardutho.org/entry/Thomas-Christians\" target=\"_blank\" rel=\"noopener noreferrer\">Thomas Christians</a> in the <em>Gorgias Encyclopedic Dictionary of the Syriac Heritage</em> places the Coonan Cross oath at Mattancherry in 1653 and names Mar Atallah in connection with a report of drowning. The place, oath and sequence after the bishop’s removal make a connection plausible. The Dutch text calls the bishop Mar Iohannes. This comparison cannot establish that the names refer to the same man. The limited literature check establishes no publication priority.</p>\n<h2>Do not repeat</h2>\n<ul><li>Use 2601/391 and 436 for the headwords and 2715/442–445 for the address, landing and oath. Preserve 1643 when quoting the copy.</li><li>Do not join the end of 445 directly to the text on 446. The catchword on 445 is <code>mapile</code> [?], 446 opens with <code>Cochin</code> and introduces another complaint, and the folio numbers jump from 481 on 445 to 483 on 447. Locate folio 482 or a parallel copy before reconstructing the close.</li><li>The 1732 inquiry in 1.04.02 inv.nr. 2248, scans 1392–1417, remains a separate open question from OAL-20261228-04.</li></ul>",
+      "updated_by": [],
+      "superseded_by": [],
+      "updates_entries": [
+        {
+          "id": "OAL-20261228-04",
+          "title": "Two further Nasrani documents in VOC papers: a 1748 petition on an oath at Mattancherry and a 1732 church inquiry at 'Paloertij'",
+          "date": "2026-12-28",
+          "status": "open_lead",
+          "status_label": "Open lead",
+          "url": "/entry/OAL-20261228-04.html"
+        },
+        {
+          "id": "OAL-20261229-10",
+          "title": "Finding Malabar records across catalogue levels at Wellcome, the Vatican and the VOC",
+          "date": "2026-12-29",
+          "status": "open_lead",
+          "status_label": "Open lead",
+          "url": "/entry/OAL-20261229-10.html"
+        }
+      ],
+      "supersedes_entries": []
+    },
     {
       "id": "OAL-20261229-11",
       "url": "/entry/OAL-20261229-11.html",
@@ -272,6 +359,14 @@
           "status": "open_lead",
           "status_label": "Open lead",
           "url": "/entry/OAL-20261229-13.html"
+        },
+        {
+          "id": "OAL-20261229-14",
+          "title": "Candanattij in the Malabar gazetteer and the petition recounting the Mattancherry oath",
+          "date": "2026-12-29",
+          "status": "verified",
+          "status_label": "Verified",
+          "url": "/entry/OAL-20261229-14.html"
         }
       ],
       "superseded_by": [],
@@ -1086,7 +1181,16 @@
       ],
       "body_markdown": "## Evidence checked\n\nGLOBALISE machine text of the scans listed above. A search of the English machine translations for \"St. Thomas Christians\" and related phrases gave 852 documents, so many more remain unread.\n\n## Leads\n\n1. **1748 petition.** From the cattanars and Syrian Christians of \"Candanattij en Paroe\" to Commander Siersma. It says Mar Iohannes landed at \"Maliapoer\" in the Quilon year 828, which the Dutch text equates with 1643, was seized by the Portuguese and sent away. The Christians then gathered in the church of Mattancherij and swore an oath. Quilon year 828 falls about 1652-1653, so the clerk's 1643 looks wrong.\n2. **1732 inquiry.** The Syrians claimed the running of the parish under a palm-leaf grant from the King of Cochin. The other side said a captain with leprosy built the chapel, and that an older plank church of the St Thomas Christians had stood near a temple, where its cross could still be seen.\n\n## Next step\n\nRead both on the scans and compare the 1748 account with published accounts of the oath.\n\n## Do not repeat\n\n- Do not present either as new before checking the published literature. That check has not been done.",
       "body_html": "<h2>Evidence checked</h2>\n<p>GLOBALISE machine text of the scans listed above. A search of the English machine translations for &quot;St. Thomas Christians&quot; and related phrases gave 852 documents, so many more remain unread.</p>\n<h2>Leads</h2>\n<ol><li><strong>1748 petition.</strong> From the cattanars and Syrian Christians of &quot;Candanattij en Paroe&quot; to Commander Siersma. It says Mar Iohannes landed at &quot;Maliapoer&quot; in the Quilon year 828, which the Dutch text equates with 1643, was seized by the Portuguese and sent away. The Christians then gathered in the church of Mattancherij and swore an oath. Quilon year 828 falls about 1652-1653, so the clerk&#x27;s 1643 looks wrong.</li><li><strong>1732 inquiry.</strong> The Syrians claimed the running of the parish under a palm-leaf grant from the King of Cochin. The other side said a captain with leprosy built the chapel, and that an older plank church of the St Thomas Christians had stood near a temple, where its cross could still be seen.</li></ol>\n<h2>Next step</h2>\n<p>Read both on the scans and compare the 1748 account with published accounts of the oath.</p>\n<h2>Do not repeat</h2>\n<ul><li>Do not present either as new before checking the published literature. That check has not been done.</li></ul>",
-      "updated_by": [],
+      "updated_by": [
+        {
+          "id": "OAL-20261229-14",
+          "title": "Candanattij in the Malabar gazetteer and the petition recounting the Mattancherry oath",
+          "date": "2026-12-29",
+          "status": "verified",
+          "status_label": "Verified",
+          "url": "/entry/OAL-20261229-14.html"
+        }
+      ],
       "superseded_by": [],
       "updates_entries": [],
       "supersedes_entries": []
@@ -1709,6 +1813,22 @@
       "url": "https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf",
       "checked_scope": "PDF page 9, nos. 18 and 19. Compared 2012.002.0039 with Borg.sir.36 p0002.",
       "notes": "HTTP 200. The composition of no. 18 is reversed relative to the Vatican print."
+    },
+    {
+      "id": "gedsh-thomas-christians",
+      "name": "Gorgias Encyclopedic Dictionary of the Syriac Heritage",
+      "access_status": "open_web",
+      "url": "https://gedsh.bethmardutho.org/entry/Thomas-Christians",
+      "checked_scope": "Sebastian P. Brock, Thomas Christians, paragraph on Mar Atallah and the 1653 oath at Mattancherry.",
+      "notes": "HTTP 200. A published comparison for VOC 2715. The Dutch account names Mar Iohannes."
+    },
+    {
+      "id": "kerala-calling-kollam-era",
+      "name": "Kerala Calling (Government of Kerala)",
+      "access_status": "open_web",
+      "url": "https://keralacalling.kerala.gov.in/manipravalam-literatures-depiction-of-keralas-material-life/",
+      "checked_scope": "Manipravalam Literature’s Depiction of Kerala’s Material Life, paragraph on the Kollam era beginning in 825 CE.",
+      "notes": "The HTML article returned HTTP 200. The September 2023 issue PDF on prd.kerala.gov.in returned HTTP 404."
     }
   ]
 }
