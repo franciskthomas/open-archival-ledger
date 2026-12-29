@@ -14,8 +14,8 @@
       "name": "DigiVatLib Syriac Funds (Borg.sir, Vat.sir)",
       "access_status": "open_api",
       "url": "https://digi.vatlib.it/",
-      "checked_scope": "41 Kerala/Malabar-linked shelfmarks probed; 26 live HTTP 200 manifests cached, 15 returned HTTP 404 (including 8 known Kerala/Mar Joseph codices not yet digitized). 61 visual inspections completed.",
-      "notes": "21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (1468 Nomocanon with 1556 Mar Joseph Bassein note) is live and open for deep inspection."
+      "checked_scope": "41 Kerala/Malabar-linked shelfmarks probed; 26 live HTTP 200 manifests cached, 15 returned HTTP 404 (including 8 known Kerala/Mar Joseph codices not yet digitized). Deep inspection completed on Borg.sir.52 (145 canvases; metadata/OPAC/prefaces/1556 Bassein note/1779 Garshuni colophon) and edge-canvas verification on Vat.sir.129 (193 canvases, HTTP 200); Vat.sir.128 and Borg.sir.53 confirmed HTTP 404 on 2026-12-29.",
+      "notes": "21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (OAL-20261229-15) is a 24 April 1779 CE Roman Propaganda Fide transcript by Elias Fathallah of Vat.sir.128 (not a 1468 codex as in Scher 1909, p. 262) and is currently the only digitized Syriac witness on DigiVatLib to Mar Joseph's December 1556 Bassein colophon."
     },
     {
       "id": "wellcome-api",
