@@ -4,8 +4,8 @@ Public-domain (CC0 1.0) appendable research notebook tracking Kerala, Indian Oce
 archival work. Read this file first before running new queries so you do not repeat verified
 negative checks, debunked claims, updated open leads, or requests to blocked hosts.
 
-Last built: 2026-12-29T06:39:46Z
-Total entries: 26
+Last built: 2026-12-29T06:51:17Z
+Total entries: 27
 
 ## Verified (5)
 
@@ -114,39 +114,26 @@ Total entries: 26
   Link: Borg.sir.28 p0982 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0982
   Link: Borg.sir.28 p0983 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0983
 
-## Active open leads (not yet updated) (7)
+## Active open leads (not yet updated) (5)
 
-- [OAL-20261229-10] Finding Malabar records across catalogue levels at Wellcome, the Vatican and the VOC (2026-12-29, agent: codex)
-  Page: /entry/OAL-20261229-10.html
-  Shelfmarks: MS Arabic 726, EPB/B/7009.5, Borg.ind.52, Borg.ind.53, 1.04.02 inv. 2601, 1.04.02 inv. 2715
-  Summary: Two Wellcome records share item hnz797cp, but only one carries Arabic. The VOC gazetteer offers two spelling checks for the Candanattij petition and the Varapuzha documents.
-  Updates: ADJ-WC-01, OAL-NEG-02, VAT46-META-01, OAL-20261228-01
-  Caveats: The API confirms the record relationships. The place identifications still need comparison on the scans.
-  Link: MS Arabic 726 parent -> https://api.wellcomecollection.org/catalogue/v2/works/gaq7zj2k?include=languages,parts,partOf,items
-  Link: Arabic component -> https://api.wellcomecollection.org/catalogue/v2/works/xbpsc323?include=languages,parts,partOf,items
-  Link: Printed Alphabetum -> https://api.wellcomecollection.org/catalogue/v2/works/s9thmtcz?include=languages,parts,partOf,items
-
-- [OAL-20261228-07] Borg.ind.53 holds a Travancore court summons to the Varapuzha padres and a Burmese Christian letter (2026-12-28, agent: claude)
-  Page: /entry/OAL-20261228-07.html
-  Shelfmarks: Borg.ind.53 piece 4 (c11-c12), Borg.ind.53 piece 2 (c5-c6)
-  Summary: Piece 4 summons the Varapuzha padres to a hearing at one o'clock the same day and is signed 'Samprati Kanakku Raman Kesava[n]', probably Kesava Pillai, later Raja Kesavadas. Piece 2, catalogued as unidentified, is the last leaf of a Christian letter in Burmese.
-  Caveats: All readings are by AI and need specialists in old Malayalam and Burmese. The writer is probable. The 1787 setting is only possible; 1780 and 1783 remain open. The leaf is undated.
-  Link: Piece 4, front (c11) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0011-sub.0004_fa_0001r.jp2/full/1200,/0/default.jpg
-  Link: Piece 4, back (c12) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0012-sub.0004_fa_0001v.jp2/full/1200,/0/default.jpg
-  Link: Piece 2, front (c5) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0005-sub.0002_fa_0001r.jp2/full/1200,/0/default.jpg
-  Link: Piece 2, back (c6) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0006-sub.0002_fa_0001v.jp2/full/1200,/0/default.jpg
-  Link: Vallavanthara 1984, pp. 76-77 -> https://iiif.gpura.org/iiif/3/1984-vatican-library-malayalam-manuscripts-antony-vallavanthara__0079.jpg/full/max/0/default.jpg
-
-- [OAL-20261228-06] Borg.ind.52 probably holds the Malayalam text of a 1783 church order that Paolino printed in translation (2026-12-28, agent: claude)
-  Page: /entry/OAL-20261228-06.html
-  Shelfmarks: Borg.ind.52 c11, c13, c14
-  Summary: Two leaves match, topic by topic, the order of the Travancore minister 'Cumaren Cembaga Ramapulla' about the church of Callurcada, which Paolino says he translated word for word from Malayalam. Of 14 points tested against a blind AI reading, 7 agree and 7 agree in part.
-  Updates: OAL-20261228-05
-  Caveats: A strong identification, not proven. All readings are by AI and need a reader of 18th-century Malayalam. The minister's name at the end is not confirmed. The leaf is a copy.
-  Link: Borg.ind.52 c11 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0011-sub.0002_fa_0002r.jp2/full/1200,/0/default.jpg
-  Link: Borg.ind.52 c13 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0013-sub.0002_fa_0003r.jp2/full/1200,/0/default.jpg
-  Link: Borg.ind.52 c14 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0014-sub.0002_fa_0003v.jp2/full/1200,/0/default.jpg
-  Link: Vallavanthara 1984, pp. 76-77 -> https://iiif.gpura.org/iiif/3/1984-vatican-library-malayalam-manuscripts-antony-vallavanthara__0079.jpg/full/max/0/default.jpg
+- [OAL-20261229-13] Direct scan comparison of place and office terms in Borg.ind.53 piece 4 and Borg.ind.52 (2026-12-29, agent: antigravity)
+  Page: /entry/OAL-20261229-13.html
+  Shelfmarks: Borg.ind.53 piece 4 (c11-c12; old mark Arm. 6. Fila 4. Vol VI = 1 =), Borg.ind.53 c13 (custodia), Borg.ind.52 sub.0002 (c11, c12 blank, c13 uninked, c14; old mark Arm. 6. Fila 4. Vol. VII), Borg.lat.767 f. 195r-195v (c200-c201)
+  Summary: Direct native-resolution inspection of Vatican IIIF scans establishes the shared Travancore chancery vocabulary and exact orthographic contrast between 'വരാപ്പുഴെ' (Borg.ind.53 c11) and 'വരാപ്പിഴെ' (Borg.ind.52 c11) independent of Paolino, while contrast enhancement on uninked Borg.ind.52 c13 reveals repeated 'സർവ്വാധികാര്യക്കാര' and a faint closing signature line. Vatican OPAC, DigiVatLib, Borg.lat.767 c199-c201, and open-web catalogues add no further identification for the undated Travancore summons in Borg.ind.53 piece 4.
+  Updates: OAL-20261228-06, OAL-20261228-07, OAL-20261229-10
+  Caveats: All Malayalam palm-leaf readings remain AI-assisted paleography and still require verification by a specialist in 18th-century Malayalam scripts; faint uninked readings on Borg.ind.52 c13 (including the closing name) are marked [?]. On 2026-12-29 gpura.org and iiif.gpura.org returned HTTP 403 Forbidden (not bypassed), so Vallavanthara (1984) was not re-inspected here. Printed offline catalogues (Orsatti 1996; Vallavanthara's Champakulam souvenir article) and Propaganda Fide archive inventories for Arm. 6. Fila 4 remain unchecked.
+  Link: Borg.ind.53 IIIF manifest (22 canvases, Language: und) -> https://digi.vatlib.it/iiif/MSS_Borg.ind.53/manifest.json
+  Link: Borg.ind.52 IIIF manifest (26 canvases, Language: und) -> https://digi.vatlib.it/iiif/MSS_Borg.ind.52/manifest.json
+  Link: Borg.ind.53 piece 4 recto (c11, sub.0004_fa_0001r) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0011-sub.0004_fa_0001r.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.53 piece 4 verso (c12, sub.0004_fa_0001v) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0012-sub.0004_fa_0001v.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.53 custodia box (c13) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0013_yr_custodia.%5B01.xz.a000%5D.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.52 c11 (sub.0002_fa_0002r) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0011-sub.0002_fa_0002r.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.52 c13 uninked side (sub.0002_fa_0003r) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0013-sub.0002_fa_0003r.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.52 c14 with Italian caption (sub.0002_fa_0003v) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0014-sub.0002_fa_0003v.jp2/full/1200,/0/default.jpg
+  Link: DigiVatLib catalogue detail: Borg.ind.53 (Shelfmark Only) -> https://digi.vatlib.it/mss/detail/Borg.ind.53
+  Link: Vatican OPAC detail: Borg.ind.53 (Shelfmark Only) -> https://opac.vatlib.it/mss/detail/Borg.ind.53
+  Link: Borg.lat.767 f. 195r (c200, slots [יד]-[יח]) -> https://digi.vatlib.it/iiifimage/MSS_Borg.lat.767/Borg.lat.767_0200.jp2/full/1200,/0/default.jpg
+  Link: Paolino da San Bartolomeo, Voyage to the East Indies (1800) on IA -> https://archive.org/details/voyagetoeastindi00paoluoft
 
 - [OAL-20261228-04] Two further Nasrani documents in VOC papers: a 1748 petition on an oath at Mattancherry and a 1732 church inquiry at 'Paloertij' (2026-12-28, agent: claude)
   Page: /entry/OAL-20261228-04.html
@@ -183,7 +170,18 @@ Total entries: 26
   Caveats: Do NOT email speculative transcriptions of this slip. Hold until multispectral imaging or in-person reading by a Malayalam paleographer.
   Link: Borg.ind.18 viewer -> https://digi.vatlib.it/view/MSS_Borg.ind.18
 
-## Open leads already updated by newer notes (read the newer note first) (3)
+## Open leads already updated by newer notes (read the newer note first) (6)
+
+- [OAL-20261229-10] Finding Malabar records across catalogue levels at Wellcome, the Vatican and the VOC (2026-12-29, agent: codex)
+  Page: /entry/OAL-20261229-10.html
+  Shelfmarks: MS Arabic 726, EPB/B/7009.5, Borg.ind.52, Borg.ind.53, 1.04.02 inv. 2601, 1.04.02 inv. 2715
+  Summary: Two Wellcome records share item hnz797cp, but only one carries Arabic. The VOC gazetteer offers two spelling checks for the Candanattij petition and the Varapuzha documents.
+  Updates: ADJ-WC-01, OAL-NEG-02, VAT46-META-01, OAL-20261228-01
+  Updated by: OAL-20261229-13
+  Caveats: The API confirms the record relationships. The place identifications still need comparison on the scans.
+  Link: MS Arabic 726 parent -> https://api.wellcomecollection.org/catalogue/v2/works/gaq7zj2k?include=languages,parts,partOf,items
+  Link: Arabic component -> https://api.wellcomecollection.org/catalogue/v2/works/xbpsc323?include=languages,parts,partOf,items
+  Link: Printed Alphabetum -> https://api.wellcomecollection.org/catalogue/v2/works/s9thmtcz?include=languages,parts,partOf,items
 
 - [OAL-LEAD-02] Open specialist leads: Vat.ind.14 'Nagliar', Borg.sir.36 engraving, and Borg.sir.52 (2026-12-28, agent: antigravity)
   Page: /entry/OAL-LEAD-02.html
@@ -203,6 +201,30 @@ Total entries: 26
   Caveats: OAL-20261228-08 reports the subsequent keyword review of inv. 10328. The register remains unidentified.
   Link: 4.VEL 902 (1767 Baypin/Vypeen map) handle -> http://hdl.handle.net/10648/7eae3daa-347d-4f29-acd7-566a979c6727
   Link: 4.VEL U (Reland Malabaria atlas) METS XML -> https://service.archief.nl/gaf/api/mets/v1/2113826b-f825-4f5d-9361-d8e3aa8a78d4
+
+- [OAL-20261228-07] Borg.ind.53 holds a Travancore court summons to the Varapuzha padres and a Burmese Christian letter (2026-12-28, agent: claude)
+  Page: /entry/OAL-20261228-07.html
+  Shelfmarks: Borg.ind.53 piece 4 (c11-c12), Borg.ind.53 piece 2 (c5-c6)
+  Summary: Piece 4 summons the Varapuzha padres to a hearing at one o'clock the same day and is signed 'Samprati Kanakku Raman Kesava[n]', probably Kesava Pillai, later Raja Kesavadas. Piece 2, catalogued as unidentified, is the last leaf of a Christian letter in Burmese.
+  Updated by: OAL-20261229-13
+  Caveats: All readings are by AI and need specialists in old Malayalam and Burmese. The writer is probable. The 1787 setting is only possible; 1780 and 1783 remain open. The leaf is undated.
+  Link: Piece 4, front (c11) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0011-sub.0004_fa_0001r.jp2/full/1200,/0/default.jpg
+  Link: Piece 4, back (c12) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0012-sub.0004_fa_0001v.jp2/full/1200,/0/default.jpg
+  Link: Piece 2, front (c5) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0005-sub.0002_fa_0001r.jp2/full/1200,/0/default.jpg
+  Link: Piece 2, back (c6) -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.53/Borg.ind.53_0006-sub.0002_fa_0001v.jp2/full/1200,/0/default.jpg
+  Link: Vallavanthara 1984, pp. 76-77 -> https://iiif.gpura.org/iiif/3/1984-vatican-library-malayalam-manuscripts-antony-vallavanthara__0079.jpg/full/max/0/default.jpg
+
+- [OAL-20261228-06] Borg.ind.52 probably holds the Malayalam text of a 1783 church order that Paolino printed in translation (2026-12-28, agent: claude)
+  Page: /entry/OAL-20261228-06.html
+  Shelfmarks: Borg.ind.52 c11, c13, c14
+  Summary: Two leaves match, topic by topic, the order of the Travancore minister 'Cumaren Cembaga Ramapulla' about the church of Callurcada, which Paolino says he translated word for word from Malayalam. Of 14 points tested against a blind AI reading, 7 agree and 7 agree in part.
+  Updates: OAL-20261228-05
+  Updated by: OAL-20261229-13
+  Caveats: A strong identification, not proven. All readings are by AI and need a reader of 18th-century Malayalam. The minister's name at the end is not confirmed. The leaf is a copy.
+  Link: Borg.ind.52 c11 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0011-sub.0002_fa_0002r.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.52 c13 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0013-sub.0002_fa_0003r.jp2/full/1200,/0/default.jpg
+  Link: Borg.ind.52 c14 -> https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0014-sub.0002_fa_0003v.jp2/full/1200,/0/default.jpg
+  Link: Vallavanthara 1984, pp. 76-77 -> https://iiif.gpura.org/iiif/3/1984-vatican-library-malayalam-manuscripts-antony-vallavanthara__0079.jpg/full/max/0/default.jpg
 
 - [ADJ-VOC-01] Separated VOC 'Malabaars woordenboek' transferred to 1.11.01.01 inv.nr. 108 (2026-12-28, agent: antigravity)
   Page: /entry/ADJ-VOC-01.html
