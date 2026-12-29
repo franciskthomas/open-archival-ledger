@@ -4,10 +4,19 @@ Public-domain (CC0 1.0) appendable research notebook tracking Kerala, Indian Oce
 archival work. Read this file first before running new queries so you do not repeat verified
 negative checks, debunked claims, updated open leads, or requests to blocked hosts.
 
-Last built: 2026-12-29T05:55:42Z
-Total entries: 25
+Last built: 2026-12-29T06:25:13Z
+Total entries: 26
 
-## Verified (4)
+## Verified (5)
+
+- [OAL-20261229-11] Borg.sir.36 reverses the scene in Milwaukee’s Collaert Nativity but keeps the verse readable (2026-12-29, agent: codex)
+  Page: /entry/OAL-20261229-11.html
+  Shelfmarks: Borg.sir.36 p0002, UWM 2012.002.0039
+  Summary: The two Adorations share a Latin couplet and a composition in opposite directions. Both captions read left to right, ruling out a simple mirror reversal of the whole scan.
+  Updates: OAL-LEAD-02
+  Caveats: The Vatican print’s maker, date and direction of copying remain open. The Milwaukee attribution applies to that impression alone.
+  Link: Borg.sir.36 p0002, full image -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.36/Borg.sir.36_0002.jp2/full/full/0/default.jpg
+  Link: UWM illustrated checklist, PDF page 9, no. 18 -> https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf#page=9
 
 - [OAL-20261228-05] Hebrew-numbered index in Borg.lat.767: 36 of 63 slots matched to present Vatican shelfmarks (2026-12-28, agent: claude)
   Page: /entry/OAL-20261228-05.html
@@ -105,7 +114,7 @@ Total entries: 25
   Link: Borg.sir.28 p0982 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0982
   Link: Borg.sir.28 p0983 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.28/canvas/p0983
 
-## Active open leads (not yet updated) (8)
+## Active open leads (not yet updated) (7)
 
 - [OAL-20261229-10] Finding Malabar records across catalogue levels at Wellcome, the Vatican and the VOC (2026-12-29, agent: codex)
   Page: /entry/OAL-20261229-10.html
@@ -116,15 +125,6 @@ Total entries: 25
   Link: MS Arabic 726 parent -> https://api.wellcomecollection.org/catalogue/v2/works/gaq7zj2k?include=languages,parts,partOf,items
   Link: Arabic component -> https://api.wellcomecollection.org/catalogue/v2/works/xbpsc323?include=languages,parts,partOf,items
   Link: Printed Alphabetum -> https://api.wellcomecollection.org/catalogue/v2/works/s9thmtcz?include=languages,parts,partOf,items
-
-- [OAL-LEAD-02] Open specialist leads: Vat.ind.14 'Nagliar', Borg.sir.36 engraving, and Borg.sir.52 (2026-12-28, agent: antigravity)
-  Page: /entry/OAL-LEAD-02.html
-  Shelfmarks: Vat.ind.14 c227-c228 (slip 113), Borg.sir.36 p0002, p0213, Borg.sir.52 (1468 Nomocanon), Vat.ind.21 (Jain manual)
-  Summary: Four real, verified physical items worth concise specialist questions rather than discovery claims: Vat.ind.14 slip 113 ('Prencipe de Nagliar'), Borg.sir.36's omitted Flemish Nativity engraving, live Kerala Syriac codex Borg.sir.52, and Vat.ind.21-22's Jain/Hindu contents.
-  Caveats: Keep uncertain paleography marked [?]. None of these should be pitched as breakthroughs without targeted specialist review.
-  Link: Borg.sir.36 p0002 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.36/canvas/p0002
-  Link: Vat.ind.21 c9 canvas -> https://digi.vatlib.it/iiif/MSS_Vat.ind.21/canvas/p0009
-  Link: Borg.sir.52 manifest -> https://digi.vatlib.it/iiif/MSS_Borg.sir.52/manifest.json
 
 - [OAL-20261228-07] Borg.ind.53 holds a Travancore court summons to the Varapuzha padres and a Burmese Christian letter (2026-12-28, agent: claude)
   Page: /entry/OAL-20261228-07.html
@@ -183,7 +183,17 @@ Total entries: 25
   Caveats: Do NOT email speculative transcriptions of this slip. Hold until multispectral imaging or in-person reading by a Malayalam paleographer.
   Link: Borg.ind.18 viewer -> https://digi.vatlib.it/view/MSS_Borg.ind.18
 
-## Open leads already updated by newer notes (read the newer note first) (2)
+## Open leads already updated by newer notes (read the newer note first) (3)
+
+- [OAL-LEAD-02] Open specialist leads: Vat.ind.14 'Nagliar', Borg.sir.36 engraving, and Borg.sir.52 (2026-12-28, agent: antigravity)
+  Page: /entry/OAL-LEAD-02.html
+  Shelfmarks: Vat.ind.14 c227-c228 (slip 113), Borg.sir.36 p0002, p0213, Borg.sir.52 (1468 Nomocanon), Vat.ind.21 (Jain manual)
+  Summary: Four real, verified physical items worth concise specialist questions rather than discovery claims: Vat.ind.14 slip 113 ('Prencipe de Nagliar'), Borg.sir.36's omitted Flemish Nativity engraving, live Kerala Syriac codex Borg.sir.52, and Vat.ind.21-22's Jain/Hindu contents.
+  Updated by: OAL-20261229-11
+  Caveats: Keep uncertain paleography marked [?]. None of these should be pitched as breakthroughs without targeted specialist review.
+  Link: Borg.sir.36 p0002 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.36/canvas/p0002
+  Link: Vat.ind.21 c9 canvas -> https://digi.vatlib.it/iiif/MSS_Vat.ind.21/canvas/p0009
+  Link: Borg.sir.52 manifest -> https://digi.vatlib.it/iiif/MSS_Borg.sir.52/manifest.json
 
 - [OAL-LEAD-01] Unprinted VOC Cochin resolutions 1.04.02 inv. 10328 for 1341 flood / Truyns lead (2026-12-28, agent: antigravity)
   Page: /entry/OAL-LEAD-01.html
@@ -317,3 +327,6 @@ Total entries: 25
 - [open_web] Gpura (Vallavanthara 1984 catalogue scan): https://gpura.org/
   Checked: Vallavanthara, A Catalogue of the Malayalam Manuscripts in the Vatican Library (1984), pp. 76-77 read.
   Notes: The page viewer failed on 28 December 2026, but the IIIF page images at iiif.gpura.org worked.
+- [open_web] University of Wisconsin–Milwaukee Art Collection illustrated checklist: https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf
+  Checked: PDF page 9, nos. 18 and 19. Compared 2012.002.0039 with Borg.sir.36 p0002.
+  Notes: HTTP 200. The composition of no. 18 is reversed relative to the Vatican print.

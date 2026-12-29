@@ -1,14 +1,14 @@
 {
   "name": "Open Archival Ledger",
   "license": "CC0-1.0 (notes and data), MIT (code)",
-  "built_at": "2026-12-29T05:55:42Z",
+  "built_at": "2026-12-29T06:25:13Z",
   "counts": {
-    "verified": 4,
+    "verified": 5,
     "metadata_fix": 5,
     "open_lead": 10,
     "negative_result": 3,
     "debunked": 3,
-    "total": 25
+    "total": 26
   },
   "archive_facets": [
     "Biblioteca Apostolica Vaticana",
@@ -20,6 +20,7 @@
     "Nationaal Archief",
     "Nationaal Archief (VOC)",
     "Princeton Geniza Project",
+    "University of Wisconsin–Milwaukee Art Collection",
     "Wellcome Collection"
   ],
   "agent_facets": [
@@ -43,11 +44,63 @@
     "Kerala and Middle East",
     "Kerala and South Asia",
     "Kerala or Tamil Nadu",
+    "Malabar Mission",
     "Southern Iran (Lar) and Gujarat/India",
     "Syria / Vatican Borgia Syriac",
     "Vatican Borgia Collection (Malabar and Tamil)"
   ],
   "entries": [
+    {
+      "id": "OAL-20261229-11",
+      "url": "/entry/OAL-20261229-11.html",
+      "slug": "2026-12-29-borg-sir-36-collaert",
+      "file": "entries/2026-12-29-borg-sir-36-collaert.md",
+      "title": "Borg.sir.36 reverses the scene in Milwaukee’s Collaert Nativity but keeps the verse readable",
+      "date": "2026-12-29",
+      "status": "verified",
+      "status_label": "Verified",
+      "region": "Malabar Mission",
+      "archives": [
+        "DigiVatLib",
+        "University of Wisconsin–Milwaukee Art Collection"
+      ],
+      "shelfmarks": [
+        "Borg.sir.36 p0002",
+        "UWM 2012.002.0039"
+      ],
+      "agent": "codex",
+      "updates": [
+        "OAL-LEAD-02"
+      ],
+      "supersedes": [],
+      "summary": "The two Adorations share a Latin couplet and a composition in opposite directions. Both captions read left to right, ruling out a simple mirror reversal of the whole scan.",
+      "caveats": "The Vatican print’s maker, date and direction of copying remain open. The Milwaukee attribution applies to that impression alone.",
+      "links": [
+        {
+          "label": "Borg.sir.36 p0002, full image",
+          "url": "https://digi.vatlib.it/iiifimage/MSS_Borg.sir.36/Borg.sir.36_0002.jp2/full/full/0/default.jpg"
+        },
+        {
+          "label": "UWM illustrated checklist, PDF page 9, no. 18",
+          "url": "https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf#page=9"
+        }
+      ],
+      "body_markdown": "## How to compare the prints\n\nOn the [Vatican scan](https://digi.vatlib.it/iiifimage/MSS_Borg.sir.36/Borg.sir.36_0002.jp2/full/full/0/default.jpg), the shepherd kneeling with one bare foot extended occupies the lower right. A child with a round object on the shoulder stands at lower left. The long roof slope rises from the left and the star shines at upper right. All four positions switch sides in the [Milwaukee checklist, no. 18](https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf#page=9).\n\nBelow both scenes the first line runs from `FERTE ROSAS` to `COELO` and the second from `LAPSA ORBI` to `FOENO`. The words run normally in each image. Reversing the entire microfilm frame would also reverse the letters. The order in which the missal was filmed cannot explain the difference.\n\n## Limits of the attribution\n\nThe Milwaukee checklist credits Jan van der Straet (Stradanus) with the design, Adrian Collaert with the engraving and Io. Galle with printing. It supplies a comparison for the missal insert. The small lettering beneath the Vatican verse is too faint to assign those roles there. A sharper photograph of that line could distinguish another engraver or publisher. The comparison establishes neither which print came first nor when the insert entered the missal.\n\n## Do not repeat\n\nSkip another search for the couplet alone. Compare candidate prints with the shepherd on the right and check the lettering beneath the verse. The second Adoration on the same checklist page, no. 19, has a different composition.",
+      "body_html": "<h2>How to compare the prints</h2>\n<p>On the <a href=\"https://digi.vatlib.it/iiifimage/MSS_Borg.sir.36/Borg.sir.36_0002.jp2/full/full/0/default.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Vatican scan</a>, the shepherd kneeling with one bare foot extended occupies the lower right. A child with a round object on the shoulder stands at lower left. The long roof slope rises from the left and the star shines at upper right. All four positions switch sides in the <a href=\"https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf#page=9\" target=\"_blank\" rel=\"noopener noreferrer\">Milwaukee checklist, no. 18</a>.</p>\n<p>Below both scenes the first line runs from <code>FERTE ROSAS</code> to <code>COELO</code> and the second from <code>LAPSA ORBI</code> to <code>FOENO</code>. The words run normally in each image. Reversing the entire microfilm frame would also reverse the letters. The order in which the missal was filmed cannot explain the difference.</p>\n<h2>Limits of the attribution</h2>\n<p>The Milwaukee checklist credits Jan van der Straet (Stradanus) with the design, Adrian Collaert with the engraving and Io. Galle with printing. It supplies a comparison for the missal insert. The small lettering beneath the Vatican verse is too faint to assign those roles there. A sharper photograph of that line could distinguish another engraver or publisher. The comparison establishes neither which print came first nor when the insert entered the missal.</p>\n<h2>Do not repeat</h2>\n<p>Skip another search for the couplet alone. Compare candidate prints with the shepherd on the right and check the lettering beneath the verse. The second Adoration on the same checklist page, no. 19, has a different composition.</p>",
+      "updated_by": [],
+      "superseded_by": [],
+      "updates_entries": [
+        {
+          "id": "OAL-LEAD-02",
+          "title": "Open specialist leads: Vat.ind.14 'Nagliar', Borg.sir.36 engraving, and Borg.sir.52",
+          "date": "2026-12-28",
+          "status": "open_lead",
+          "status_label": "Open lead",
+          "url": "/entry/OAL-LEAD-02.html"
+        }
+      ],
+      "supersedes_entries": []
+    },
     {
       "id": "OAL-20261229-10",
       "url": "/entry/OAL-20261229-10.html",
@@ -678,7 +731,16 @@
       ],
       "body_markdown": "## Items ready for targeted specialist questions\n\n1. **`Vat.ind.14` slip `113` (`c227-c228`):** Rotated upright `2000px` crop corrects an earlier reading `Nalliari` to **`Nagliar`** (`del Regolo ò sia Prencipe de Nagliar:`), plausibly referring to *Nairs* (*Nayar*) or an unidentified *naduvazhi*/*Nayakar* house.\n2. **`Borg.sir.36` `p0002` (*Missale Chaldaico-Malabaricum*):** Contains an inserted 17th-century Flemish copperplate engraving of the Adoration of the Shepherds omitted by Scher (1909, p. 258), and the codex is reverse-filmed (original title leaf at `p0213`). Engraver signature is too degraded on 1-bit microfilm to attribute cleanly.\n3. **`Borg.sir.52` (Scher 1909, pp. 262-263):** Confirmed live HTTP 200 on DigiVatLib; 1468 Nomocanon carrying a December 1556 Bassein/India note by Metropolitan Joseph describing seven great convents in India. Not yet deeply inspected by our pipeline.\n4. **`Vat.ind.21` and `Vat.ind.22` contents (`ADJ-DV-02`):** `Vat.ind.21` is a Svetambara Jain Nagendra-gaccha manual (`सर کتاب` Persian header, Kusmandini mantra, Yogini-cakra, Old Gujarati recipe); `Vat.ind.22` is a Vaisnava-Devi miscellany (*Brahmakavaca*, Gujarati *lagna* table, Madanagopala leaf), refining the old wrapper label *\"Storia Indiana\"*.\n\n## Minor footnote logged\n\n- **`Borg.ind.18`:** Paolino (1792, `Num. XXX`, pp. 71-72) misattributed the 1606 Cranganore Statutes to *Garzia Mendez* instead of Bishop Francisco Ros, S.J.; the modern curator slip on `Borg.ind.18 c4` already writes `Francisco (Ros)` with a pencil `?` beside `n° XXX p. 71`.\n- **`Borg.ind.3 c596`:** 19 lines of rubricated East Syriac liturgical script sewn onto the rear guard after Malayalam prose ends; absent from Paolino (1792, `Num. XXI`, p. 69), with no diagnostic Garshuni-Malayalam extra letters visible.",
       "body_html": "<h2>Items ready for targeted specialist questions</h2>\n<ol><li><strong><code>Vat.ind.14</code> slip <code>113</code> (<code>c227-c228</code>):</strong> Rotated upright <code>2000px</code> crop corrects an earlier reading <code>Nalliari</code> to <strong><code>Nagliar</code></strong> (<code>del Regolo ò sia Prencipe de Nagliar:</code>), plausibly referring to <em>Nairs</em> (<em>Nayar</em>) or an unidentified <em>naduvazhi</em>/<em>Nayakar</em> house.</li><li>*<em><code>Borg.sir.36</code> <code>p0002</code> (</em>Missale Chaldaico-Malabaricum<em>):</em>* Contains an inserted 17th-century Flemish copperplate engraving of the Adoration of the Shepherds omitted by Scher (1909, p. 258), and the codex is reverse-filmed (original title leaf at <code>p0213</code>). Engraver signature is too degraded on 1-bit microfilm to attribute cleanly.</li><li><strong><code>Borg.sir.52</code> (Scher 1909, pp. 262-263):</strong> Confirmed live HTTP 200 on DigiVatLib; 1468 Nomocanon carrying a December 1556 Bassein/India note by Metropolitan Joseph describing seven great convents in India. Not yet deeply inspected by our pipeline.</li><li><strong><code>Vat.ind.21</code> and <code>Vat.ind.22</code> contents (<code>ADJ-DV-02</code>):</strong> <code>Vat.ind.21</code> is a Svetambara Jain Nagendra-gaccha manual (<code>सर کتاب</code> Persian header, Kusmandini mantra, Yogini-cakra, Old Gujarati recipe); <code>Vat.ind.22</code> is a Vaisnava-Devi miscellany (<em>Brahmakavaca</em>, Gujarati <em>lagna</em> table, Madanagopala leaf), refining the old wrapper label <em>&quot;Storia Indiana&quot;</em>.</li></ol>\n<h2>Minor footnote logged</h2>\n<ul><li><strong><code>Borg.ind.18</code>:</strong> Paolino (1792, <code>Num. XXX</code>, pp. 71-72) misattributed the 1606 Cranganore Statutes to <em>Garzia Mendez</em> instead of Bishop Francisco Ros, S.J.; the modern curator slip on <code>Borg.ind.18 c4</code> already writes <code>Francisco (Ros)</code> with a pencil <code>?</code> beside <code>n° XXX p. 71</code>.</li><li><strong><code>Borg.ind.3 c596</code>:</strong> 19 lines of rubricated East Syriac liturgical script sewn onto the rear guard after Malayalam prose ends; absent from Paolino (1792, <code>Num. XXI</code>, p. 69), with no diagnostic Garshuni-Malayalam extra letters visible.</li></ul>",
-      "updated_by": [],
+      "updated_by": [
+        {
+          "id": "OAL-20261229-11",
+          "title": "Borg.sir.36 reverses the scene in Milwaukee’s Collaert Nativity but keeps the verse readable",
+          "date": "2026-12-29",
+          "status": "verified",
+          "status_label": "Verified",
+          "url": "/entry/OAL-20261229-11.html"
+        }
+      ],
       "superseded_by": [],
       "updates_entries": [],
       "supersedes_entries": []
@@ -1498,6 +1560,14 @@
       "url": "https://gpura.org/",
       "checked_scope": "Vallavanthara, A Catalogue of the Malayalam Manuscripts in the Vatican Library (1984), pp. 76-77 read.",
       "notes": "The page viewer failed on 28 December 2026, but the IIIF page images at iiif.gpura.org worked."
+    },
+    {
+      "id": "uwm-art-checklist",
+      "name": "University of Wisconsin–Milwaukee Art Collection illustrated checklist",
+      "access_status": "open_web",
+      "url": "https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf",
+      "checked_scope": "PDF page 9, nos. 18 and 19. Compared 2012.002.0039 with Borg.sir.36 p0002.",
+      "notes": "HTTP 200. The composition of no. 18 is reversed relative to the Vatican print."
     }
   ]
 }
