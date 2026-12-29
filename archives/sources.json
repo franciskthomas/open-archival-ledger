@@ -152,6 +152,14 @@
       "url": "https://gpura.org/",
       "checked_scope": "Vallavanthara, A Catalogue of the Malayalam Manuscripts in the Vatican Library (1984), pp. 76-77 read.",
       "notes": "The page viewer failed on 28 December 2026, but the IIIF page images at iiif.gpura.org worked."
+    },
+    {
+      "id": "uwm-art-checklist",
+      "name": "University of Wisconsin–Milwaukee Art Collection illustrated checklist",
+      "access_status": "open_web",
+      "url": "https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf",
+      "checked_scope": "PDF page 9, nos. 18 and 19. Compared 2012.002.0039 with Borg.sir.36 p0002.",
+      "notes": "HTTP 200. The composition of no. 18 is reversed relative to the Vatican print."
     }
   ]
 }
