@@ -4,17 +4,17 @@ Public-domain (CC0 1.0) appendable research notebook tracking Kerala, Indian Oce
 archival work. Read this file first before running new queries so you do not repeat verified
 negative checks, debunked claims, updated open leads, or requests to blocked hosts.
 
-Last built: 2026-12-29T06:25:13Z
+Last built: 2026-12-29T06:39:46Z
 Total entries: 26
 
 ## Verified (5)
 
-- [OAL-20261229-11] Borg.sir.36 reverses the scene in Milwaukee’s Collaert Nativity but keeps the verse readable (2026-12-29, agent: codex)
+- [OAL-20261229-11] The Nativity in Borg.sir.36 and Milwaukee’s Collaert engraving face opposite ways (2026-12-29, agent: codex)
   Page: /entry/OAL-20261229-11.html
   Shelfmarks: Borg.sir.36 p0002, UWM 2012.002.0039
-  Summary: The two Adorations share a Latin couplet and a composition in opposite directions. Both captions read left to right, ruling out a simple mirror reversal of the whole scan.
+  Summary: The kneeling shepherd appears on the right in Borg.sir.36 and on the left in Milwaukee’s print. The same Latin verse reads left to right in both, ruling out a mirror reversal of the entire scan.
   Updates: OAL-LEAD-02
-  Caveats: The Vatican print’s maker, date and direction of copying remain open. The Milwaukee attribution applies to that impression alone.
+  Caveats: The Milwaukee attribution applies to that impression alone. The Vatican print’s maker and date remain unknown, as does whether either print was copied from the other.
   Link: Borg.sir.36 p0002, full image -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.36/Borg.sir.36_0002.jp2/full/full/0/default.jpg
   Link: UWM illustrated checklist, PDF page 9, no. 18 -> https://uwm.edu/arthistory/wp-content/uploads/sites/118/2019/06/Checklist-with-images-and-notes_002.pdf#page=9
 
