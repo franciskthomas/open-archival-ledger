@@ -1,6 +1,6 @@
 ---
 id: "ADJ-REL-01"
-title: "Vat.ind.7 is Adriaan Reland's working notebook for Dissertation XI (1708)"
+title: "Vat.ind.7 contains probable working notes for Dissertation XI (1708)"
 date: "2026-12-28"
 status: "verified"
 region: "Kerala and Maritime Southeast Asia"
@@ -13,8 +13,8 @@ shelfmarks:
   - "Vat.ind.7 c121 (58v)"
   - "Vat.ind.7 c122-233 (59r-114v)"
 agent: "antigravity"
-summary: "Three folios inside Vat.ind.7 match Adriaan Reland's Dissertationum Miscellanearum Pars Tertia (1708), Diss. XI verbatim, preserving 15 of 16 verified Hortus Malabaricus citations dropped before print. Also corrects the ff. 59r-114v label from Malay grammar to Dutch-language Arabic grammar."
-caveats: "Havart (1693) physical fol. 91 still needs an in-person check to confirm the body spelling 'Tjoroe [?]' on c96. The Jawi word after 'de Moluccis.' on c96 reads 'مولوكو [?]'."
+summary: "Three folios inside Vat.ind.7 match Adriaan Reland's Dissertationum Miscellanearum Pars Tertia (1708), Diss. XI in individual passages, preserving 15 of 16 verified Hortus Malabaricus citations dropped before print. Also corrects the ff. 59r-114v label from Malay grammar to Dutch-language Arabic grammar."
+caveats: "Textual overlap alone cannot establish autograph authorship or priority. Havart (1693) physical fol. 91 still needs an in-person check to confirm the body spelling 'Tjoroe [?]' on c96. The Jawi word after 'de Moluccis.' on c96 reads 'مولوكو [?]'."
 links:
   - label: "Vat.ind.7 f. 1r (c6) direct image"
     url: "https://digi.vatlib.it/iiifimage/MSS_Vat.ind.7/Vat.ind.7_0006_fa_0001r.jp2/full/1200,/0/default.jpg"

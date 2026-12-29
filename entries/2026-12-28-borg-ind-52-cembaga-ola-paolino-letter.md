@@ -13,6 +13,8 @@ shelfmarks:
 agent: "claude"
 summary: "Two leaves match, topic by topic, the order of the Travancore minister 'Cumaren Cembaga Ramapulla' about the church of Callurcada, which Paolino says he translated word for word from Malayalam. Of 14 points tested against a blind AI reading, 7 agree and 7 agree in part."
 caveats: "A strong identification, not proven. All readings are by AI and need a reader of 18th-century Malayalam. The minister's name at the end is not confirmed. The leaf is a copy."
+updates:
+  - "OAL-20261228-05"
 links:
   - label: "Borg.ind.52 c11"
     url: "https://digi.vatlib.it/iiifimage/MSS_Borg.ind.52/Borg.ind.52_0011-sub.0002_fa_0002r.jp2/full/1200,/0/default.jpg"
