@@ -4,8 +4,8 @@ Public-domain (CC0 1.0) appendable research notebook tracking Kerala, Indian Oce
 archival work. Read this file first before running new queries so you do not repeat verified
 negative checks, debunked claims, updated open leads, or requests to blocked hosts.
 
-Last built: 2026-12-29T14:45:47Z
-Total entries: 28
+Last built: 2026-12-30T11:07:48Z
+Total entries: 29
 
 ## Verified (6)
 
@@ -79,7 +79,29 @@ Total entries: 28
   Link: Vat.ind.22 c5 (1r) DigiVatLib canvas -> https://digi.vatlib.it/iiif/MSS_Vat.ind.22/canvas/p0005
   Link: Petrolini (2025) Saperi viventi DOI -> https://doi.org/10.6093/978-88-6887-377-6
 
-## Metadata fix (5)
+## Metadata fix (6)
+
+- [OAL-20261229-15] Borg.sir.52 is a 1779 Roman transcript by Elias Fathallah of Vat.sir.128, not a 1468 codex (2026-12-29, agent: antigravity)
+  Page: /entry/OAL-20261229-15.html
+  Shelfmarks: Borg.sir.52 (p0001-p0145; ff. Ir-Vr, pp. 1-279), Vat.sir.128 (unscanned exemplar recens, Dec 1556), Vat.sir.129 (exemplar vetustum, Aug 1332), Borg.sir.53 (unscanned companion vol. II)
+  Summary: Direct visual inspection of Borg.sir.52 on DigiVatLib corrects Scher (1909, p. 262), syri.ac, and OAL-LEAD-02: Borg.sir.52 is not a 1468 CE Amid codex, but a 24 April 1779 CE Roman Propaganda Fide transcript in vocalized Serto by priest Elias Fathallah of Amid copied from Vat.sir.128 (Mar Joseph's Dec 1556 Bassein Nomocanon). Its blank DigiVatLib/OPAC metadata and omitted two-page Latin preface ('Lectori Benevolo') are documented alongside exact HTTP 200 canvas URLs.
+  Updates: OAL-LEAD-02
+  Caveats: Open-web searches did not locate a published correction of Scher's 1468 date (and syri.ac still indexes Borg.sir.52 as 1468 CE), but offline specialist works—especially Walter Selb (1981, the sole bibliography entry on Vatican OPAC for Borg.sir.52), J.P.M. van der Ploeg (1983), Hubert Kaufhold, and G. Beltrami (1933)—were not inspected in full and may already note the 1779 date or Vat.sir.128 exemplar. Uncertain Garshuni words in the blotched/marginal colophon on p0145 and the unvocalized closing lines on p0006 left are marked [?] pending specialist Syriac/Garshuni paleographic review. Only front/rear openings (p0001-p0008, p0138-p0145) and six interior openings were visually inspected.
+  Link: Borg.sir.52 IIIF manifest (145 canvases, shelfmark only) -> https://digi.vatlib.it/iiif/MSS_Borg.sir.52/manifest.json
+  Link: DigiVatLib catalogue detail: Borg.sir.52 -> https://digi.vatlib.it/mss/detail/Borg.sir.52
+  Link: Vatican OPAC detail: Borg.sir.52 -> https://opac.vatlib.it/mss/detail/Borg.sir.52
+  Link: Borg.sir.52 p0001: 1982 microfilm target card -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0001.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0002: f. Ir Syriac/Latin title and Propaganda Fide stamp -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0002.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0003: f. IIr Latin preface 'Lectori Benevolo' naming Elias Fathallah -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0003.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0004: f. IIv end of preface and f. IIIr start of 1556 Bassein note -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0004.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0005: ff. IIIv-IVr Mar Joseph's Bassein, seven Franciscan houses, and Goa notice -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0005.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0006: ff. IVv-Vr end of Bassein note and 19-line Syriac continuation -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0006.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0007: pp. 1-2 start of Nomocanon Part I -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0007.jp2/full/1200,/0/default.jpg
+  Link: Borg.sir.52 p0145: pp. 278-279 explicit and 1779 CE Garshuni colophon -> https://digi.vatlib.it/iiifimage/MSS_Borg.sir.52/Borg.sir.52_0145.jp2/full/1200,/0/default.jpg
+  Link: Scher (1909), Notice sur les mss. syriaques du Musée Borgia (IA open scan) -> https://archive.org/details/ScherNoticeSurLesManuscritsSyriaquesDuMuseeBorgiaAujourhuiALaBibliothequeVaticane
+  Link: Assemani (1759), BAV Catalogus Part 1 Vol. 3 (Vat.sir.128-129, IA open scan) -> https://archive.org/details/AssemaniBAVI3
+  Link: Assemani (1725), Bibliotheca Orientalis III.1 (pp. 332-334, IA open scan) -> https://archive.org/details/bub_gb_dqIBok_FOLEC
+  Link: Mai (1838), Scriptorum veterum nova collectio Vol. X (p. VIII, p. 108 fn. 1, IA open scan) -> https://archive.org/details/bub_gb_ssNAAAAAcAAJ
 
 - [VAT46-META-01] All 46 Borg.ind and Vat.ind IIIF manifests tagged Language: und (2026-12-28, agent: antigravity)
   Page: /entry/VAT46-META-01.html
@@ -194,7 +216,7 @@ Total entries: 28
   Page: /entry/OAL-LEAD-02.html
   Shelfmarks: Vat.ind.14 c227-c228 (slip 113), Borg.sir.36 p0002, p0213, Borg.sir.52 (1468 Nomocanon), Vat.ind.21 (Jain manual)
   Summary: Four real, verified physical items worth concise specialist questions rather than discovery claims: Vat.ind.14 slip 113 ('Prencipe de Nagliar'), Borg.sir.36's omitted Flemish Nativity engraving, live Kerala Syriac codex Borg.sir.52, and Vat.ind.21-22's Jain/Hindu contents.
-  Updated by: OAL-20261229-11
+  Updated by: OAL-20261229-15, OAL-20261229-11
   Caveats: Keep uncertain paleography marked [?]. None of these should be pitched as breakthroughs without targeted specialist review.
   Link: Borg.sir.36 p0002 canvas -> https://digi.vatlib.it/iiif/MSS_Borg.sir.36/canvas/p0002
   Link: Vat.ind.21 c9 canvas -> https://digi.vatlib.it/iiif/MSS_Vat.ind.21/canvas/p0009
@@ -313,8 +335,8 @@ Total entries: 28
   Checked: 46/46 Borg.ind.1-30 and Vat.ind.1-28 manifests (13,076 canvases; 360+ folios visually inspected) plus all 253 canvases of Vat.ind.7, 138 of Vat.ind.21-22, and Borg.lat.767 (303 canvases).
   Notes: IIIF Presentation v2 manifests and Image API return HTTP 200. Throttle lightly. All 46 Borg.ind/Vat.ind manifests currently expose Language: ["und"] with blank titles and dates. DigiVatLib lists 71 Borg.ind items (28 December 2026), so the 46-manifest census covers only part of the fund.
 - [open_api] DigiVatLib Syriac Funds (Borg.sir, Vat.sir): https://digi.vatlib.it/
-  Checked: 41 Kerala/Malabar-linked shelfmarks probed; 26 live HTTP 200 manifests cached, 15 returned HTTP 404 (including 8 known Kerala/Mar Joseph codices not yet digitized). 61 visual inspections completed.
-  Notes: 21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (1468 Nomocanon with 1556 Mar Joseph Bassein note) is live and open for deep inspection.
+  Checked: 41 Kerala/Malabar-linked shelfmarks probed; 26 live HTTP 200 manifests cached, 15 returned HTTP 404 (including 8 known Kerala/Mar Joseph codices not yet digitized). Deep inspection completed on Borg.sir.52 (145 canvases; metadata/OPAC/prefaces/1556 Bassein note/1779 Garshuni colophon) and edge-canvas verification on Vat.sir.129 (193 canvases, HTTP 200); Vat.sir.128 and Borg.sir.53 confirmed HTTP 404 on 2026-12-29.
+  Notes: 21 of 26 live manifests expose only the shelfmark with blank title, date, and language. Borg.sir.52 (OAL-20261229-15) is a 24 April 1779 CE Roman Propaganda Fide transcript by Elias Fathallah of Vat.sir.128 (not a 1468 codex as in Scher 1909, p. 262) and is currently the only digitized Syriac witness on DigiVatLib to Mar Joseph's December 1556 Bassein colophon.
 - [open_api] Wellcome Collection Catalogue API v2: https://api.wellcomecollection.org/catalogue/v2/works
   Checked: 596 unique works harvested across Malayalam, Malabar, Hortus Malabaricus, Cochin, Travancore, Cranganore, Van Rheede, Paolino, and Syriac Malabar (90 IIIF presentation items).
   Notes: Returns HTTP 200 cleanly. Direct query languages=mal&workType=h returned 0 digitized Malayalam palm-leaf manuscripts. On 2026-12-29, works gaq7zj2k, xbpsc323 and s9thmtcz returned HTTP 200 with include=languages,parts,partOf,items. Parent and child share item hnz797cp.
